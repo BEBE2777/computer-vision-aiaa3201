@@ -9,18 +9,13 @@ size; the arms disagree on 26.1\% of images, leaving room for the pre-registered
 gain $+0.68$ points across nine (shot, seed) cells, at calibration gaps reported as achieved
 operating points, not guarantees.
 
-In practical terms the trade-off is explicit. When latency or memory dominates, DINOv2 alone
-is the operating point (148.5\,ms, 120\,MiB per image), and the confirmed DINOv2--CLIP fusion
-gains $+0.68$ points and lowers the cross-cell spread. Qwen2-VL-7B has the highest
-ranking point estimate on the matched holdout, but its advantage over DINOv2 is uncertain
-across reference seeds. Its scoring stage alone took 2.64\,s per image with 23.47\,GB
-mean peak allocation in a separate run; it produces no pixel heatmap.
+Qwen2-VL-7B has the highest ranking point estimate on the matched holdout, but its advantage
+over DINOv2 is uncertain across reference seeds. Its scoring stage took 2.64\,s per image
+with 23.47\,GB mean peak allocation in a separate run; it produces no pixel heatmap.
 
-\textbf{Limitations.} All six categories are object-centric product photographs, so nothing
-here speaks to texture or scene-level anomalies, and MVTec~AD~2's harder
-scenarios~\cite{hecklerkram2026mvtec2} mark where our conclusions stop. The Qwen branch was
-scored on 696 images reused across three reference sets, so the seed comparison tests reference stability on the same images, and its threshold recall (25.6\% on cashew) is too weak to
-drive an OK/NG decision alone. Latency and memory come from a shared GPU with a second
-tenant active.
+\textbf{Limitations.} All six categories are object-centric products; texture and scene-level
+anomalies remain untested~\cite{hecklerkram2026mvtec2}. Qwen's 696 images are reused across
+reference seeds, and its cashew recall (25.6\%) is too weak for standalone decisions. Cost
+was measured on a shared GPU.
 
 \textbf{Future work.} Test shifts and validate fusion.

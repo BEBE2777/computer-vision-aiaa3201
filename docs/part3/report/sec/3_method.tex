@@ -10,8 +10,8 @@ and three sampling seeds (0/1/2). For every category the first 20 training image
 out as a \emph{calibration set} and never used as references; the remaining normal images
 form the pool from which the $k$-th shot of the $s$-th seed is drawn
 ($\text{pool}[s \cdot \text{shot} : (s{+}1) \cdot \text{shot}]$), so every method sees
-exactly the same references for a given (shot, seed). The same 960 test images are scored by
-every system.
+exactly the same references for a given (shot, seed). The visual systems score the same 960
+test images; Qwen uses the separately identified 696-image holdout.
 
 Image-level AUROC uses the mean of the top 1\% of the pixel distance map as the anomaly
 score, as in AnomalyDINO~\cite{damm2025anomalydino}. Pixel-level AUROC is computed on maps
@@ -40,8 +40,8 @@ test label. Figure~\ref{fig:pipeline} summarises the pipeline.
 \label{sec:method-part1}
 
 The baseline treats the reference set as a template. Images are resized so that the shorter
-edge is 448 and centre-cropped, because a pixel-wise comparison needs a common frame; ECC
-registration maps every image onto the first reference; the difference between a test image
+edge is 448 and centre-cropped, because a pixel-wise comparison needs a common frame. The
+reported baseline uses no ECC registration; the difference between a test image
 and a reference is $0.5\,|\Delta I| + 0.5\,(1 - \mathrm{SSIM})$; the closest template (lowest
 mean difference) becomes the anomaly map, which is Gaussian-smoothed and aggregated with the
 same top-1\% mean as AnomalyDINO so that image AUROC stays comparable. Scores are never
@@ -110,8 +110,9 @@ The resulting wrapper mirrors the DINOv2 interface
 scoring pipeline evaluate both backbones; no scoring code is duplicated.
 
 \paragraph{Choices frozen before the grid.}
-A pilot (candle and capsules, 1-shot, seed 0) fixed four settings; none were tuned on the
-test split afterwards.
+A pilot (candle and capsules, 1-shot, seed 0) fixed four settings before the full grid.
+The pilot used AUROC on the same test categories later included in that grid; its settings
+are therefore test-informed and the full-grid result is not an independent confirmation.
 \begin{itemize}
   \item \textbf{Resolution 448, not 224.} The interpolated position table is stable at 448,
         so we keep Part~2's resolution instead of CLIP's native 224; the control is DINOv2
@@ -137,12 +138,12 @@ test split afterwards.
 \subsection{Fusion protocol and the multimodal branch}
 \label{sec:method-fusion}
 
-Fusion is pre-registered before any outcome is seen: each branch's score is standardised per
+The fusion weight was fixed before the fusion sweep, after the visual-arm pilot: each branch's score is standardised per
 category with the median and MAD of its scores on the 20 held-out normal calibration images
 (falling back to the standard deviation, then to a constant, when the MAD degenerates), and
 the fused score is $\alpha z_1 + (1-\alpha) z_2$ with the main result at $\alpha = 0.5$; the
 five-point $\alpha$ sweep is reported as a sensitivity analysis, never as a tuned optimum, and
-no test label participates in any choice~\cite{guo2017calibration}. The machinery is checked
+no test label is used to choose the fusion weight~\cite{guo2017calibration}. The machinery is checked
 with a consistency requirement: $\alpha{=}1$ and $\alpha{=}0$ must reproduce the single
 branches exactly. This protocol applies to the visual pair.
 

@@ -6,11 +6,11 @@ object-centric categories of VisA under its official configuration (94.61 image 
 1-shot, rising to 96.62 at 8-shot), then hold the scoring pipeline fixed and change exactly
 one variable at a time. Replacing the self-supervised DINOv2 encoder with CLIP's vision tower
 costs 5.6 image-AUROC points at 1-shot and the deficit does not close with more references;
-patch-level measurements attribute it to strongly anisotropic CLIP features whose distance
-maps leave normal background variance close to the decision threshold. An image-level
+patch-level measurements show anisotropy differences, without establishing causation.
+The CLIP configuration was selected using pilot test metrics, limiting independence. An image-level
 crossing of the two arms' verdicts shows both are correct on 63.2\% of the 960 test images and
 that CLIP is right on 58 images where DINOv2 is wrong -- countable complementarity that a
-pre-registered, calibration-based score-level fusion exploits: at the pre-registered weight
+fixed-weight, calibration-based score-level fusion exploits: at the fixed weight
 the fused score gains $+0.68$ points over the better single arm, averaged over nine
 (shot, seed) cells, and cuts the spread across cells from 0.88 to 0.59 points. A frozen
 multimodal branch (Qwen2-VL-7B, forced-choice scoring) obtains 95.75 macro image AUROC

@@ -123,7 +123,7 @@ while trailing 10.3 on image AUROC) are the footing for the complementarity clai
 \subsection{Why CLIP trails: anisotropy and map variance}
 \label{sec:exp-mech}
 
-The mechanism was measured, not assumed. Patch features inside one image are far more
+We measured one possible explanation. Patch features inside one image are far more
 anisotropic in CLIP's last block -- mean pairwise cosine similarity 0.57--0.67 against 0.36
 for DINOv2 L12 -- so nearest-neighbour \emph{distances} compress unevenly across the image;
 block 9, fixed before the grid, keeps that similarity at 0.31. Fig.~\ref{fig:heatmaps}
@@ -290,6 +290,8 @@ CLIP ViT-B/16 @448, L9 & 123.4 & 655 & 86.2 \\
 The controlled arms differ in patch size (14 vs 16\,px) and parameter count (22\,M vs 86\,M
 vision parameters), so E1 measures \emph{this} CLIP encoder against \emph{this} DINOv2
 encoder, not ``CLIP vs DINOv2'' in general; no patch-size-matched pair is publicly released.
+CLIP layer and framing choices used pilot AUROCs on candle and capsules test data, which
+also appear in the reported grid; the visual comparison is therefore not fully held out.
 CLIP runs at a resolution and normalisation different from its pretraining setup; the bicubic
 position-table interpolation addresses this and is probe-verified but cannot be perfect. The
 visual-pair fusion covers shots 1/2/4 (shot 8 is not fused); the Qwen branch is evaluated on

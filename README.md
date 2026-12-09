@@ -30,11 +30,22 @@ to run it on a remote GPU server.
 
 ## What each part does
 
+The final report studies a controlled DINOv2/CLIP encoder comparison, calibrated
+score-level fusion, and a separate Qwen2-VL image-level branch. The multi-block grid
+below is an additional experiment, not the final report's main fusion result.
+For the visual fusion scripts and recorded results see
+[`p2-anomaly/results/part3/fusion/`](p2-anomaly/results/part3/fusion/) and
+[`p2-anomaly/scripts/`](p2-anomaly/scripts/). The Qwen protocol, evaluation scripts,
+predictions and reproducibility notes are in
+[`results/extensions/qwen/`](results/extensions/qwen/); its scores do not provide a
+pixel-level heatmap. Report source and reproducibility appendix are in
+[`docs/part3/report/`](docs/part3/report/).
+
 | Part | Method | Entry point |
 |---|---|---|
 | 1 | Template difference: `0.5·|dI| + 0.5·(1−SSIM)` against the closest reference, Gaussian-smoothed, top-1 % mean pooling; ECC alignment available as an ablation (`--align ecc`) | `run_part1_template.py` |
 | 2 | Reproduce AnomalyDINO: DINOv2 ViT-S/14, 448 px, agnostic preprocessing, 6 VisA categories, shots {1,2,4,8}, seeds {0,1,2} | `scripts/run_part2.sh` |
-| 3 | Improvement: multi-block feature fusion (late calibration-based fusion and early concatenation) over the same protocol | `run_grid.py` |
+| 3 | Controlled DINOv2/CLIP comparison and calibrated image-score fusion; Qwen2-VL is a separate image-level branch | `scripts/run_e1_full.sh`, `scripts/fuse_sweep.py`, `results/extensions/qwen/` |
 
 All three parts are scored by the **same** code in `src/p2common.py` so that the comparison is
 apples-to-apples. Pixel-level AUROC is computed on maps resampled to 448×448 for every method.
@@ -91,6 +102,7 @@ bash scripts/run_part2.sh calib20
 python eval_maps.py --run results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20
 
 # Part 3 — multi-block fusion grid
+# Additional exploration, not the report's score-level fusion:
 python run_grid.py --name fuse_L6_9_12 --layers 6 9 12 --fusion late_z
 
 # Collect metrics into report tables
@@ -101,8 +113,27 @@ The 20 normal training images per category used for the OK/NG threshold are held
 reference pool (`--calib_exclude 20`) in both Part 1 and Part 2, so the two methods sample
 exactly the same reference images for a given (shot, seed).
 
+### Reproduce the report's visual score fusion from saved scores
+
+This runs on CPU and needs NumPy, not a GPU or the VisA images. From `p2-anomaly/`:
+
+```bash
+python scripts/score_fusion.py --selftest
+python scripts/fuse_sweep.py --scores results/part3/scores --shots 1 2 4 --seeds 0 1 2 --out /tmp/aiaa3201_fusion_check --tag verification
+```
+
+The nine saved cells cover 1/2/4-shot; 8-shot per-image dumps are not included. The
+archived report is in `results/part3/fusion/dinov2_clip_9cells.md`. The E1 grid and
+heatmap-generation scripts require the VisA data, model weights and a configured runtime;
+the historical shell scripts contain machine-specific paths and must be adapted. Qwen's
+7B held-out protocol and results are in `../results/extensions/qwen/confirm_full_v4/`.
+Its 696-image subset and image-only output must not be confused with the 960-image visual
+grid or pixel heatmaps. The original experiments used an RTX A6000; they have not been
+rerun as part of this README check.
+
 ## Notes
 
 - `scripts/remote_setup.sh` and `scripts/run_part2.sh` were written for a shared A6000 server
   and contain that machine's paths (`/tmp/slv176`, `~/aiaa3201_p2`). Adjust them for another host.
-- Results are written under `results/`, which is git-ignored apart from `.gitkeep`.
+- New run outputs may be ignored by Git; selected metrics, score dumps and figures are
+  archived under `p2-anomaly/results/` and `results/` in the repository.

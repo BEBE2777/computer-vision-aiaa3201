@@ -20,9 +20,10 @@ complete-system reference, not a controlled arm.
 
 \begin{table}[t]
 \centering
-\caption{Image-level AUROC (\%), mean\,$\pm$\,std over three seeds of the six-category
+\caption{Image-level AUROC (\%), mean\,$\pm$\,population std over three seeds of the six-category
 means. The controlled pair is DINOv2-control vs CLIP; Part~2 adds the official PCA mask
-(complete-system reference). Best per column in bold.}
+(complete-system reference). Fusion uses unmasked arms; 8-shot scores were not dumped.
+Best available result per column in bold.}
 \label{tab:image}
 \footnotesize
 \setlength{\tabcolsep}{2.2pt}
@@ -35,6 +36,7 @@ Template diff.\ (Part 1) & 52.00\,\std{1.13} & 54.08\,\std{3.38} & 55.36\,\std{3
 AnomalyDINO (Part 2, masked) & \best{94.61}\,\std{0.84} & \best{95.33}\,\std{0.46} & \best{96.15}\,\std{0.40} & \best{96.62}\,\std{0.57} \\
 DINOv2 @448 nomask (ctrl) & 93.34\,\std{0.72} & 94.16\,\std{0.27} & 94.92\,\std{0.49} & 95.37\,\std{0.72} \\
 CLIP @448 L9 nomask (E1) & 87.70\,\std{1.24} & 89.22\,\std{0.29} & 89.27\,\std{0.38} & 89.48\,\std{0.23} \\
+Score fusion (unmasked) & 94.23\,\std{0.42} & 94.82\,\std{0.21} & 95.42\,\std{0.04} & -- \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -124,21 +126,19 @@ while trailing 10.3 on image AUROC) are the footing for the complementarity clai
 The mechanism was measured, not assumed. Patch features inside one image are far more
 anisotropic in CLIP's last block -- mean pairwise cosine similarity 0.57--0.67 against 0.36
 for DINOv2 L12 -- so nearest-neighbour \emph{distances} compress unevenly across the image;
-block 9, fixed before the grid, keeps that similarity at 0.31. The direct visual consequence
-is in Fig.~\ref{fig:heatmaps}: DINOv2's
-distance field is near-flat over the background with isolated hotspots, while CLIP's block-9
-map is high-variance everywhere, so large areas of \emph{normal} background sit close to the
-decision threshold (candle: CLIP's calibration threshold 0.355 vs DINOv2's 0.269 at the same
-nominal operating point); small defects drown in background variance -- exactly the
-capsules ($-15.1$) and fryum ($-10.3$) regime.
+block 9, fixed before the grid, keeps that similarity at 0.31. Fig.~\ref{fig:heatmaps}
+shows six examples missed by both systems, including small defects and background hotspots.
+The display maps are normalised separately, so their colours do not establish differences in
+absolute variance or proximity to the image-level decision threshold. These examples
+illustrate failure modes but do not establish a causal mechanism for the performance gaps.
 
 \begin{figure}[t]
   \centering
-  \includegraphics[width=0.80\columnwidth]{figures/heatmap_panel.png}
-  \caption{Both-miss cases picked by a fixed rule before either map was inspected: ground
-  truth (top), DINOv2 distance map (middle), CLIP block-9 map (bottom) for one image per
-  category. DINOv2's field is flat with isolated hotspots; CLIP's is high-variance
-  everywhere.}
+  \includegraphics[width=\columnwidth]{figures/heatmap_panel.png}
+  \caption{Six both-miss cases, selected before inspecting the maps. From left: input,
+  ground truth, DINOv2 and CLIP block-9 distance maps. Each map is independently
+  min--max normalised for display; colours cannot be compared as absolute scores.
+  Scores and calibration thresholds are given above the maps.}
   \label{fig:heatmaps}
 \end{figure}
 
@@ -167,10 +167,11 @@ both wrong & 102 & 10.6\% \\
 \end{tabular}
 \end{table}
 
-The arms agree on only 63.2\% of images. Defects missed by both: 90 of 600; normals flagged
+Both arms are correct on 63.2\% and both wrong on 10.6\%; their binary decisions agree on
+73.9\% of images (709/960). Defects missed by both: 90 of 600; normals flagged
 by both: 12 of 360. CLIP is right on \textbf{58 images where DINOv2 is wrong} (35 of them on
 candle and pipe\_fryum, the two categories where its deficit is smallest or reversed) -- a
-concrete, countable complementarity that bounds any score-fusion gain from below and
+concrete, countable complementarity that motivates score-level fusion and
 motivates \S\ref{sec:exp-fusion}. Adding the third arm (\S\ref{sec:exp-qwen}): on the
 696-image subset that carries Qwen's per-image scores, Qwen is right on 48 of the 73 images
 where \emph{both} visual arms are wrong (65.8\%), and on 602 of 696 overall (86.5\%), while
@@ -181,7 +182,7 @@ contradicting the two visual arms on only 30 of the 423 images they both solve.
 
 \begin{table}[t]
 \centering
-\caption{Score fusion of the two visual arms, mean $\pm$ s.d.\ over nine cells (shots
+\caption{Score fusion of the two visual arms, mean $\pm$ sample s.d.\ over nine cells (shots
 1/2/4 $\times$ seeds 0/1/2; 960 test images each). Fused $=\alpha z_{\mathrm{DINOv2}} +
 (1-\alpha) z_{\mathrm{CLIP}}$ after per-category median/MAD standardisation on the 20
 calibration scores; $\alpha{=}1$/$\alpha{=}0$ reproduce the single branches exactly (max
@@ -209,9 +210,9 @@ because both arms have plateaued there and the dumps add no information). Three 
 $94.82 \pm 0.59$ against $94.14 \pm 0.88$ for DINOv2 alone and $88.73 \pm 1.12$ for CLIP
 alone: $+0.68$ points over the better arm on average, positive in eight of nine cells
 (worst $-0.04$), and the across-cell spread shrinks from 0.88 to 0.59 points -- the gain is
-small but systematic. The ceiling is set by the taxonomy: 58 ``only CLIP right'' images
-($6.0\%$) bound what any positive weighting of CLIP can add, against 193 images ($20.1\%$)
-where adding CLIP weight can only hurt. The $\alpha$ curve is flat between 0.5 and 0.75
+small but systematic. The thresholded taxonomy gives context: CLIP alone is right on 58
+images where DINOv2 is wrong, versus 193 in the reverse direction. These counts do not
+bound the AUROC gain of score fusion. The $\alpha$ curve is flat between 0.5 and 0.75
 (94.82 vs 94.88, inside one s.d.); it is a sensitivity analysis (\S\ref{sec:exp-ablation}),
 not a tuned result.
 

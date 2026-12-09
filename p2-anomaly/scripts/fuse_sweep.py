@@ -50,7 +50,10 @@ def find_dump(scores_dir, arm, shot, seed):
     """Locate one cell's dump; shot 1 / seed 0 was written under the legacy name."""
     with_cell, legacy = ARMS[arm]
     cell = f"_s{shot}_seed{seed}"
-    for pat in (with_cell.format(cell=cell), legacy):
+    patterns = [with_cell.format(cell=cell)]
+    if shot == 1 and seed == 0:
+        patterns.append(legacy)
+    for pat in patterns:
         hits = sorted(glob.glob(os.path.join(scores_dir, pat)))
         if hits:
             return hits[0]

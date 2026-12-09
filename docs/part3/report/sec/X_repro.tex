@@ -2,8 +2,9 @@
 \label{app:repro}
 
 \paragraph{Repository.}
-Everything in this report is generated from
-\url{github.com/BEBE2777/computer-vision-aiaa3201}. The mapping from claim to artefact:
+The code and recorded results are at
+\url{https://github.com/BEBE2777/computer-vision-aiaa3201}. Unless otherwise noted,
+paths below are relative to \texttt{p2-anomaly/}:
 
 \begin{table}[h]
 \centering
@@ -12,21 +13,19 @@ Everything in this report is generated from
 \toprule
 Report element & Artefact in the repository \\
 \midrule
-Part 1 grid & \texttt{results/tables/} (template-difference runner) \\
+Part 1 grid & \texttt{results/part1\_template/}; summary in \texttt{results/tables.md} \\
 Part 2 official numbers & \texttt{results/part2\_official/}, parity report \texttt{parity\_report.md} \\
 Part 2 cached authority & \texttt{results/part2\_cached/base\_L12\_v2\_final.json} \\
 E1 grids & \texttt{results/part3/tables.md}, \texttt{e1\_full.md}, \texttt{metrics.json} \\
 Per-image dumps & \texttt{results/part3/scores/*.json} (960 images per arm) \\
 Error taxonomy & \texttt{results/part3/error\_cases.csv}, \texttt{error\_taxonomy.md};
 3-way with Qwen: \texttt{error\_taxonomy\_qwen\_696.md} \\
-Multimodal branch (E2) & \texttt{results/extensions/qwen/}: frozen protocol
-\texttt{PROTOCOL\_FROZEN.md}, v4 confirmation \texttt{confirm\_full\_v4/REPORT\_V4.md},
-per-image scores \texttt{predictions\_v4\_test.json}, reference-seed stability
-\texttt{stability\_v5/REPORT\_V5.md} \\
+Multimodal branch (E2) & \texttt{../results/extensions/qwen/}: protocol, v4 confirmation,
+per-image predictions and v5 reference-seed stability \\
 Fusion & \texttt{results/part3/fusion/dinov2\_clip\_9cells.md}, scripts \texttt{scripts/score\_fusion.py}, \texttt{scripts/fuse\_sweep.py} \\
 Figures & \texttt{scripts/plot\_per\_category.py}, \texttt{scripts/plot\_pipeline.py}, \texttt{make\_figures.py}, \texttt{scripts/make\_heatmap\_panel.py} \\
 Latency / memory & \texttt{scripts/bench\_inference.py}, \texttt{scripts/run\_bench.sh} \\
-Protocol freezes & \texttt{docs/part3/} (planning, method and experiments drafts) \\
+Protocol freezes & \texttt{../docs/part3/} (planning, method and experiments drafts) \\
 \bottomrule
 \end{tabular}
 \end{table}

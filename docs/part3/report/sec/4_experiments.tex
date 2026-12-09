@@ -216,6 +216,11 @@ bound the AUROC gain of score fusion. The $\alpha$ curve is flat between 0.5 and
 (94.82 vs 94.88, inside one s.d.); it is a sensitivity analysis (\S\ref{sec:exp-ablation}),
 not a tuned result.
 
+In a post-hoc sensitivity analysis excluding the two pilot categories, the remaining four
+categories (600 images per cell) yield mean image AUROC 95.93 for fusion, 94.78 for
+DINOv2 and 91.51 for CLIP over the same nine cells. This exploratory subset analysis is
+not an independent confirmatory experiment.
+
 \emph{Reliability.} The realised false-alarm rate at the nominal 5\% threshold spans
 9.4--21.4\% across cells and weights (\emph{including} the single branches): 20
 training-normal calibration images do not cover the variation of the normal test images, so

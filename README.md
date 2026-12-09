@@ -120,10 +120,12 @@ This runs on CPU and needs NumPy, not a GPU or the VisA images. From `p2-anomaly
 ```bash
 python scripts/score_fusion.py --selftest
 python scripts/fuse_sweep.py --scores results/part3/scores --shots 1 2 4 --seeds 0 1 2 --out /tmp/aiaa3201_fusion_check --tag verification
+python scripts/four_category_sensitivity.py
 ```
 
 The nine saved cells cover 1/2/4-shot; 8-shot per-image dumps are not included. The
-archived report is in `results/part3/fusion/dinov2_clip_9cells.md`. The E1 grid and
+archived report is in `results/part3/fusion/dinov2_clip_9cells.md`. The four-category
+calculation is a post-hoc sensitivity analysis, not an independent test. The E1 grid and
 heatmap-generation scripts require the VisA data, model weights and a configured runtime;
 the historical shell scripts contain machine-specific paths and must be adapted. Qwen's
 7B held-out protocol and results are in `../results/extensions/qwen/confirm_full_v4/`.

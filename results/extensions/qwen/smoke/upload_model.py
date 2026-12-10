@@ -1,11 +1,17 @@
 """Stream-upload the local Qwen2-VL-2B model dir to the GPU box via tar over SSH stdin.
 Password from env GPU_PASS. Resumes not supported; run once.
 """
-import os, io, tarfile, paramiko, time
+import os, io, tarfile, paramiko, time, sys
 
-LOCAL = r"C:/Users/qzheng/.cache/huggingface/hub/qwen2vl2b_local"
-REMOTE_PARENT = "/data/disk2/home/qzheng610/qwen_work"
-HOST, PORT, USER = "121.12.5.46", 10084, "qzheng610"
+if len(sys.argv) != 2:
+    raise SystemExit("Usage: python upload_model.py <local_model_directory>")
+LOCAL = sys.argv[1]
+REMOTE_PARENT = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+HOST = os.environ.get("COURSE_SERVER_HOST")
+PORT = int(os.environ.get("COURSE_SERVER_PORT", "10084"))
+USER = os.environ.get("COURSE_SERVER_USER")
+if not HOST or not USER:
+    raise SystemExit("Set COURSE_SERVER_HOST and COURSE_SERVER_USER")
 
 t0 = time.time()
 buf = io.BytesIO()
@@ -15,7 +21,8 @@ print(f"packed {buf.tell()/1e6:.0f} MB in {time.time()-t0:.0f}s; uploading...", 
 buf.seek(0)
 
 c = paramiko.SSHClient()
-c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+c.load_system_host_keys()
+c.set_missing_host_key_policy(paramiko.RejectPolicy())
 c.connect(HOST, port=PORT, username=USER, password=os.environ["GPU_PASS"],
           timeout=30, allow_agent=False, look_for_keys=False)
 cmd = f"mkdir -p {REMOTE_PARENT} && tar -xz -C {REMOTE_PARENT}"

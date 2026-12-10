@@ -11,7 +11,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0000.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0000.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -19,10 +19,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -30,7 +30,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0001.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0001.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -38,10 +38,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -49,7 +49,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0002.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0002.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -57,10 +57,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -68,7 +68,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0003.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0003.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -76,10 +76,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -87,7 +87,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0004.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0004.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -95,10 +95,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -106,7 +106,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0005.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0005.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -114,10 +114,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -125,7 +125,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0006.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0006.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0006.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -133,10 +133,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -144,7 +144,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0007.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0007.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -152,10 +152,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -163,7 +163,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0008.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0008.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -171,10 +171,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -182,7 +182,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0009.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0009.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -190,10 +190,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -201,7 +201,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0010.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0010.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -209,10 +209,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -220,7 +220,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0012.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0012.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0012.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -228,10 +228,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -239,7 +239,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0014.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0014.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -247,10 +247,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -258,7 +258,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0015.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0015.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -266,10 +266,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -277,7 +277,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0017.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0017.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -285,10 +285,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -296,7 +296,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0018.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0018.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -304,10 +304,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -315,7 +315,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0019.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0019.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -323,10 +323,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -334,7 +334,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0020.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0020.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -342,10 +342,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -353,7 +353,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0021.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0021.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -361,10 +361,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -372,7 +372,7 @@
    "category": "candle",
    "true_label_for_eval_ONLY": "good",
    "query_id": "0022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0022.JPG",
+   "query_path": "VisA_pytorch/1cls/candle/train/good/0022.JPG",
    "reference_files": [
     "0034.JPG",
     "0035.JPG",
@@ -380,10 +380,10 @@
     "0037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/candle/train/good/0037.JPG"
+    "VisA_pytorch/1cls/candle/train/good/0034.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0035.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0036.JPG",
+    "VisA_pytorch/1cls/candle/train/good/0037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -391,7 +391,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/000.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/000.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -399,10 +399,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -410,7 +410,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/001.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/001.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -418,10 +418,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -429,7 +429,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/002.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/002.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -437,10 +437,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -448,7 +448,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/003.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/003.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -456,10 +456,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -467,7 +467,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/004.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/004.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -475,10 +475,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -486,7 +486,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/005.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/005.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -494,10 +494,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -505,7 +505,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "006.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/006.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/006.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -513,10 +513,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -524,7 +524,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/007.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/007.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -532,10 +532,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -543,7 +543,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/008.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/008.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -551,10 +551,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -562,7 +562,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/009.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/009.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -570,10 +570,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -581,7 +581,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/010.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/010.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -589,10 +589,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -600,7 +600,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "012.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/012.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/012.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -608,10 +608,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -619,7 +619,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/014.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/014.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -627,10 +627,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -638,7 +638,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/015.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/015.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -646,10 +646,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -657,7 +657,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/017.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/017.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -665,10 +665,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -676,7 +676,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/018.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/018.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -684,10 +684,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -695,7 +695,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/019.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/019.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -703,10 +703,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -714,7 +714,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/020.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/020.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -722,10 +722,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -733,7 +733,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/021.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/021.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -741,10 +741,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -752,7 +752,7 @@
    "category": "capsules",
    "true_label_for_eval_ONLY": "good",
    "query_id": "022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/022.JPG",
+   "query_path": "VisA_pytorch/1cls/capsules/train/good/022.JPG",
    "reference_files": [
     "034.JPG",
     "035.JPG",
@@ -760,10 +760,10 @@
     "037.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/035.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/036.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/capsules/train/good/037.JPG"
+    "VisA_pytorch/1cls/capsules/train/good/034.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/035.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/036.JPG",
+    "VisA_pytorch/1cls/capsules/train/good/037.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -771,7 +771,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/000.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/000.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -779,10 +779,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -790,7 +790,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/001.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/001.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -798,10 +798,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -809,7 +809,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/002.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/002.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -817,10 +817,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -828,7 +828,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/003.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/003.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -836,10 +836,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -847,7 +847,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/004.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/004.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -855,10 +855,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -866,7 +866,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/005.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/005.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -874,10 +874,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -885,7 +885,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/007.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/007.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -893,10 +893,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -904,7 +904,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/008.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/008.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -912,10 +912,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -923,7 +923,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/009.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/009.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -931,10 +931,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -942,7 +942,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/010.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/010.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -950,10 +950,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -961,7 +961,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "011.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/011.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/011.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -969,10 +969,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -980,7 +980,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/014.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/014.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -988,10 +988,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -999,7 +999,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/015.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/015.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1007,10 +1007,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1018,7 +1018,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "016.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/016.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/016.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1026,10 +1026,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1037,7 +1037,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/017.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/017.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1045,10 +1045,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1056,7 +1056,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/018.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/018.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1064,10 +1064,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1075,7 +1075,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/019.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/019.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1083,10 +1083,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1094,7 +1094,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/020.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/020.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1102,10 +1102,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1113,7 +1113,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/021.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/021.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1121,10 +1121,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1132,7 +1132,7 @@
    "category": "cashew",
    "true_label_for_eval_ONLY": "good",
    "query_id": "022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/022.JPG",
+   "query_path": "VisA_pytorch/1cls/cashew/train/good/022.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1140,10 +1140,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/cashew/train/good/035.JPG"
+    "VisA_pytorch/1cls/cashew/train/good/032.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/033.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/034.JPG",
+    "VisA_pytorch/1cls/cashew/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1151,7 +1151,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/000.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/000.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1159,10 +1159,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1170,7 +1170,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/001.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/001.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1178,10 +1178,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1189,7 +1189,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/002.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/002.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1197,10 +1197,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1208,7 +1208,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/003.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/003.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1216,10 +1216,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1227,7 +1227,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/004.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/004.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1235,10 +1235,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1246,7 +1246,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/005.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/005.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1254,10 +1254,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1265,7 +1265,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/007.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/007.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1273,10 +1273,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1284,7 +1284,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/008.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/008.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1292,10 +1292,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1303,7 +1303,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/009.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/009.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1311,10 +1311,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1322,7 +1322,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/010.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/010.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1330,10 +1330,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1341,7 +1341,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "011.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/011.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/011.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1349,10 +1349,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1360,7 +1360,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/014.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/014.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1368,10 +1368,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1379,7 +1379,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/015.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/015.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1387,10 +1387,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1398,7 +1398,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "016.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/016.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/016.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1406,10 +1406,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1417,7 +1417,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/017.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/017.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1425,10 +1425,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1436,7 +1436,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/018.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/018.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1444,10 +1444,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1455,7 +1455,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/019.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/019.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1463,10 +1463,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1474,7 +1474,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/020.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/020.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1482,10 +1482,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1493,7 +1493,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/021.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/021.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1501,10 +1501,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1512,7 +1512,7 @@
    "category": "chewinggum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/022.JPG",
+   "query_path": "VisA_pytorch/1cls/chewinggum/train/good/022.JPG",
    "reference_files": [
     "031.JPG",
     "032.JPG",
@@ -1520,10 +1520,10 @@
     "034.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
+    "VisA_pytorch/1cls/chewinggum/train/good/031.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/032.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/033.JPG",
+    "VisA_pytorch/1cls/chewinggum/train/good/034.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1531,7 +1531,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/000.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/000.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1539,10 +1539,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1550,7 +1550,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/001.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/001.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1558,10 +1558,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1569,7 +1569,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/002.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/002.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1577,10 +1577,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1588,7 +1588,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/003.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/003.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1596,10 +1596,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1607,7 +1607,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/004.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/004.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1615,10 +1615,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1626,7 +1626,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/005.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/005.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1634,10 +1634,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1645,7 +1645,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/007.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/007.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1653,10 +1653,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1664,7 +1664,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/008.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/008.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1672,10 +1672,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1683,7 +1683,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/009.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/009.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1691,10 +1691,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1702,7 +1702,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/010.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/010.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1710,10 +1710,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1721,7 +1721,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "011.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/011.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/011.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1729,10 +1729,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1740,7 +1740,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/014.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/014.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1748,10 +1748,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1759,7 +1759,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/015.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/015.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1767,10 +1767,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1778,7 +1778,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "016.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/016.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/016.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1786,10 +1786,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1797,7 +1797,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/017.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/017.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1805,10 +1805,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1816,7 +1816,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/018.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/018.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1824,10 +1824,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1835,7 +1835,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/019.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/019.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1843,10 +1843,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1854,7 +1854,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/020.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/020.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1862,10 +1862,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1873,7 +1873,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/021.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/021.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1881,10 +1881,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1892,7 +1892,7 @@
    "category": "fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/022.JPG",
+   "query_path": "VisA_pytorch/1cls/fryum/train/good/022.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1900,10 +1900,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1911,7 +1911,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "000.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/000.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/000.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1919,10 +1919,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1930,7 +1930,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "001.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/001.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/001.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1938,10 +1938,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1949,7 +1949,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "002.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/002.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/002.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1957,10 +1957,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1968,7 +1968,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "003.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/003.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/003.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1976,10 +1976,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -1987,7 +1987,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "004.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/004.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/004.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -1995,10 +1995,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2006,7 +2006,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "005.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/005.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/005.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2014,10 +2014,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2025,7 +2025,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "007.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/007.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/007.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2033,10 +2033,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2044,7 +2044,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "008.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/008.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/008.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2052,10 +2052,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2063,7 +2063,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "009.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/009.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/009.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2071,10 +2071,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2082,7 +2082,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "010.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/010.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/010.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2090,10 +2090,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2101,7 +2101,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "011.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/011.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/011.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2109,10 +2109,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2120,7 +2120,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "014.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/014.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/014.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2128,10 +2128,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2139,7 +2139,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "015.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/015.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/015.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2147,10 +2147,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2158,7 +2158,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "016.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/016.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/016.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2166,10 +2166,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2177,7 +2177,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "017.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/017.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/017.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2185,10 +2185,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2196,7 +2196,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "018.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/018.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/018.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2204,10 +2204,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2215,7 +2215,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "019.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/019.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/019.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2223,10 +2223,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2234,7 +2234,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "020.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/020.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/020.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2242,10 +2242,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2253,7 +2253,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "021.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/021.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/021.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2261,10 +2261,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   },
@@ -2272,7 +2272,7 @@
    "category": "pipe_fryum",
    "true_label_for_eval_ONLY": "good",
    "query_id": "022.JPG",
-   "query_path": "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/022.JPG",
+   "query_path": "VisA_pytorch/1cls/pipe_fryum/train/good/022.JPG",
    "reference_files": [
     "032.JPG",
     "033.JPG",
@@ -2280,10 +2280,10 @@
     "035.JPG"
    ],
    "reference_paths": [
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
-    "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
+    "VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+    "VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG"
    ],
    "subset_rule": "query IDs identical to v4 calib manifest; refs = archived 4shot_seed2"
   }

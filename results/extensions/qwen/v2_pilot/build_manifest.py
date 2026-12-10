@@ -10,10 +10,11 @@ Labels are stored ONLY in true_label_for_eval_ONLY (never sent to the model).
 """
 import os, sys, json, random
 
-DATA = "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls"
-REFS = "/data/disk2/home/qzheng610/qwen_work/refs_archive/1shot_seed0"
-OLD = "/data/disk2/home/qzheng610/qwen_work/v2/old_pilot_images_all.json"
-OUT = "/data/disk2/home/qzheng610/qwen_work/v2/manifest_v2.json"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", f"{BASE}/data/VisA_pytorch/1cls")
+REFS = os.environ.get("QWEN_SEED0_REFS_DIR", f"{BASE}/refs_archive/1shot_seed0")
+OLD = f"{BASE}/v2/old_pilot_images_all.json"
+OUT = f"{BASE}/v2/manifest_v2.json"
 
 CATS = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]
 N_PER_LABEL = 10

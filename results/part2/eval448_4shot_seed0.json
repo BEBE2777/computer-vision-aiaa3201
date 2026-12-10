@@ -1,7 +1,7 @@
 {
   "shot": 4,
   "seed": 0,
-  "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+  "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
   "mean_image_auroc": 0.958361111111111,
   "mean_pixel_auroc": 0.9839823334452725,
   "per_category": {

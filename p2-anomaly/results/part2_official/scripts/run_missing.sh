@@ -1,22 +1,23 @@
 #!/bin/bash
-# AIAA3201 P2 - fill in the 9 missing official AnomalyDINO cells.
-# Runs as qzheng610, writes into a self-owned tree; reads slv176 assets read-only.
+# ARCHIVED: historical AIAA3201 P2 run script; all required cells are now complete.
+# Do not launch on a shared GPU without adapting paths and obtaining a slot.
+# Runs as student, writes into a self-owned tree; reads courseuser assets read-only.
 set -u
-WORK=/tmp/qzheng610_p2
+WORK=${SCRATCH_ROOT:-/tmp/aiaa3201_student}
 cd "$WORK" || exit 1
-export DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2
+export DINOV2_HUB_DIR=third_party/dinov2
 export MPLBACKEND=Agg
 export OMP_NUM_THREADS=1
 export PYTHONUNBUFFERED=1
-export HOME=/data/disk1/home/qzheng610
+export HOME=${PROJECT_HOME:-$HOME}
 
-PY=/tmp/slv176/venv/bin/python
-SC=/data/disk1/home/slv176/aiaa3201_p2/code/anomalydino/run_anomalydino.py
+PY=python
+SC=./code/anomalydino/run_anomalydino.py
 TAG=calib20r2
 LOGD="$WORK/logs"
 mkdir -p "$LOGD"
 
-COMMON="--dataset VisA --model_name dinov2_vits14 --data_root /tmp/slv176/data/VisA_pytorch/1cls --preprocess agnostic --resolution 448 --calib_exclude 20 --eval_clf --no-eval_segm --faiss_on_cpu --warmup_iters 3 --refs_dump --tag $TAG"
+COMMON="--dataset VisA --model_name dinov2_vits14 --data_root data/VisA_pytorch/1cls --preprocess agnostic --resolution 448 --calib_exclude 20 --eval_clf --no-eval_segm --faiss_on_cpu --warmup_iters 3 --refs_dump --tag $TAG"
 
 stamp() { date '+%F %T'; }
 

@@ -10,7 +10,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 MODEL_ID = "Qwen/Qwen2-VL-2B-Instruct"
-LOCAL_DIR = r"C:/Users/qzheng/.cache/huggingface/hub/qwen2vl2b_local"
+LOCAL_DIR = os.environ.get(
+    "QWEN_MODEL_DIR",
+    os.path.expanduser("~/.cache/huggingface/hub/qwen2vl2b_local"),
+)
 PROMPT_FILE = Path(__file__).resolve().parent.parent / "prompts" / "qwen_inspect_v1.txt"
 SCHEMA_FILE = Path(__file__).resolve().parent.parent / "prompts" / "schema_v1.json"
 OUT = Path(__file__).resolve().parent

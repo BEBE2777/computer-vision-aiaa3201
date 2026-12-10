@@ -8,8 +8,9 @@ Writes manifest_v5_s{N}_{S}sh_smoke.json next to the test manifest.
 """
 import argparse, json, os, sys
 
-BASE = "/data/disk2/home/qzheng610/qwen_work"
-DATA = BASE + "/data/VisA_pytorch/1cls"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", BASE + "/data/VisA_pytorch/1cls")
+REFS_ROOT = os.environ.get("QWEN_REFS_DIR", BASE + "/refs_archive")
 CATS = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]
 
 ap = argparse.ArgumentParser()
@@ -29,7 +30,7 @@ for cat in CATS:
         assert (cat, e["query_id"]) not in seen, f"duplicate {cat}/{e['query_id']}"
         seen.add((cat, e["query_id"]))
         # verify refs against the archived json + count == shots
-        refj = json.load(open(f"{BASE}/refs_archive/{a.shots}shot_seed{a.seed}/"
+        refj = json.load(open(f"{REFS_ROOT}/{a.shots}shot_seed{a.seed}/"
                               f"{cat}_shot={a.shots}_seed={a.seed}.json"))
         assert e["reference_files"] == refj["reference_files"], \
             f"refs mismatch vs archive for {cat}"

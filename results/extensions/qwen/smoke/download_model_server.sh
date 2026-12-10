@@ -1,9 +1,9 @@
 #!/bin/bash
 # Download Qwen2-VL-2B directly on the GPU box via hf-mirror (fast internal network).
-V=/tmp/slv176/venv/bin/python
-T=/data/disk2/home/qzheng610/qwen_work/pylibs
-DST=/data/disk2/home/qzheng610/qwen_work/qwen2vl2b_local
-LOG=/data/disk2/home/qzheng610/qwen_work/model_dl.log
+V=python
+T=${QWEN_WORK_DIR:-$HOME/qwen_work}/pylibs
+DST=${QWEN_WORK_DIR:-$HOME/qwen_work}/qwen2vl2b_local
+LOG=${QWEN_WORK_DIR:-$HOME/qwen_work}/model_dl.log
 exec > "$LOG" 2>&1
 echo "START $(date)"
 export HF_ENDPOINT=https://hf-mirror.com

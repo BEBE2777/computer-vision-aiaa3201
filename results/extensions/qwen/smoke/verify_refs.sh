@@ -1,11 +1,11 @@
 #!/bin/bash
 # Verify archived refs match rebuilt 1cls reference pool exactly.
-LOG=/data/disk2/home/qzheng610/qwen_work/verify_refs.log
+LOG=${QWEN_WORK_DIR:-$HOME/qwen_work}/verify_refs.log
 exec > "$LOG" 2>&1
 echo "START $(date)"
-REFS=/data/disk2/home/qzheng610/qwen_work/refs_archive
-DATA=/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls
-/tmp/slv176/venv/bin/python - "$REFS" "$DATA" <<'PY'
+REFS=${QWEN_WORK_DIR:-$HOME/qwen_work}/refs_archive
+DATA=${QWEN_WORK_DIR:-$HOME/qwen_work}/data/VisA_pytorch/1cls
+python - "$REFS" "$DATA" <<'PY'
 import os, sys, json
 refs_root, data_root = sys.argv[1], sys.argv[2]
 cats=["candle","capsules","cashew","chewinggum","fryum","pipe_fryum"]

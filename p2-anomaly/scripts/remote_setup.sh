@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # AIAA3201 Project 2 -- remote environment bootstrap (A6000 server)
-# Layout: code in ~/aiaa3201_p2 , heavy stuff in /tmp/slv176 (root fs has ~80G free)
+# Layout: code in ~/aiaa3201_p2 , heavy stuff in /tmp/aiaa3201 (root fs has ~80G free)
 set -u
-WORK=/tmp/slv176
+WORK=/tmp/aiaa3201
 LOG=$WORK/logs
 mkdir -p "$WORK" "$LOG"
 export PATH="$HOME/.local/bin:$PATH"

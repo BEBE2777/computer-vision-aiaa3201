@@ -1,29 +1,34 @@
-# Part 3 results (visual branch, E1 + stage-4 tables/figures)
+# Part 3: controlled visual and multimodal experiments
 
-Artifacts in this directory are produced by the scripts listed below; every number comes from the
-frozen protocol recorded in `e1_pilot.md` §3 (CLIP ViT-B/16 @448, block 9, `short_edge` framing,
-no foreground mask; DINOv2 ViT-S/14 @448 block 12 with the same no-mask protocol as the control).
+These archives support the final report at `../../../docs/part3/report/main.pdf`. The main visual
+comparison uses a matched protocol on six VisA categories, 960 test images, shots {1, 2, 4,
+8}, and seeds {0, 1, 2}. Qwen is a separate image-level branch evaluated on a 696-image
+holdout; it does not produce pixel heatmaps.
 
-| file | what it holds | produced by |
-|---|---|---|
-| `e1_pilot.md` | pilot rows and the frozen configuration (stage 3, steps 2–3) | manual |
-| `e1_full.md` | full 6×4×3 grid: three-line comparison, taxonomy, qualitative read-out | narrative over `tables.md` |
-| `tables.md` | machine-generated tables (image and pixel AUROC, mean ± std over seeds) | `make_tables.py` |
-| `metrics.json` | the same numbers in JSON, consumed by `make_figures.py` | `make_tables.py` |
-| `error_taxonomy.md` / `error_cases.csv` | per-image verdicts of the two controlled arms, crossed 2×2 (with an empty `vlm_verdict` column for the Qwen branch) | `scripts/error_taxonomy.py` |
-| `figs/auroc_vs_shots.png` | AUROC vs shots for all four lines | `make_figures.py` |
-| `figs/heatmap_panel.png` | same test images scored by both backbones, with ground truth | `scripts/make_heatmap_panel.py` |
-| `part2_official_agg_final.json` | Part 2 official aggregates reshaped into the grid layout so a single aggregation path covers all lines | `scripts/build_part2_grid_json.py` |
-| `scores/` | grid outputs (`*_final.json`) and the per-image score dumps of the 1-shot seed-0 cell (`e1_*_nomask.json`, `cases.json`); the `.npy` score maps stay on the server (`/tmp/slv176/grid/scores/maps/`) because they are binary and regenerable | `run_grid.py`, `scripts/dump_scores.py` |
+| File | Contents |
+|---|---|
+| `e1_pilot.md` | Pilot settings and the CLIP configuration-selection caveat |
+| `e1_full.md` | DINOv2/CLIP grid results, per-category differences, and error analysis |
+| `tables.md`, `metrics.json` | Aggregated image/pixel AUROC metrics |
+| `scores/` | Per-image score dumps and archived 1-shot/seed-0 cases |
+| `error_taxonomy.md`, `error_cases.csv` | Crossed decisions for the two visual arms |
+| `fusion/` | Calibration-based score-fusion sweep across nine cells |
+| `bench_t6/bench_report.md` | Batch-1 latency and memory benchmark with six CPU threads |
+| `figs/` | AUROC curves, per-category chart, two-arm heatmap panel, pipeline diagram |
 
-Reproduce, in order:
+The five-case figure comparing template, AnomalyDINO and CLIP is in
+`../../../docs/part3/report/figures/five_case_method_comparison.png`; its score sidecar is alongside
+it. DINOv2/CLIP maps were reconstructed from cached features and verified against the
+archived image-level scores before plotting. Raw feature caches, weights and full-resolution
+anomaly maps are not included. Use `../../scripts/rebuild_case_maps_from_cache.py` and
+`../../scripts/make_five_method_panel.py` to regenerate the supplementary comparison.
 
-```bash
-# 1. grids (CLIP line, then the DINOv2 control at the same resolution/protocol)
-bash scripts/run_e1_full.sh
-# 2. per-image scores, shared case list, heatmaps, taxonomy, tables, curves
-bash scripts/run_stage4.sh
-```
+## Interpretation notes
 
-`run_stage4.sh` waits for the `E1_DONE` marker written by `run_e1_full.sh`, so the two can be
-launched back to back.
+- The CLIP layer and framing were selected using pilot test metrics on candle and capsules;
+  the full-grid comparison is therefore not fully independent. This is disclosed in the
+  report and `e1_pilot.md`.
+- The four-category fusion sensitivity calculation is post hoc, not a new confirmatory test.
+- Qwen's 696-image results and exploratory Qwen/DINOv2 fusion are documented separately in
+  `../../../results/extensions/qwen/` and must not be conflated with the 960-image visual
+  evaluation.

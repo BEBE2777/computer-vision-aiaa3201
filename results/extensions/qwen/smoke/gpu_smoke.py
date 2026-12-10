@@ -11,10 +11,10 @@ behaviour, latency and peak GPU memory on the actual deployment device.
 import os, sys, json, time, hashlib, argparse, random
 import torch
 
-BASE = "/data/disk2/home/qzheng610/qwen_work"
-DATA = BASE + "/data/VisA_pytorch/1cls"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", BASE + "/data/VisA_pytorch/1cls")
 REFS = BASE + "/refs_archive"
-PROMPT = open("/data/disk2/home/qzheng610/qwen_work/prompt_v1.txt", encoding="utf-8").read()
+PROMPT = open("qwen_work/prompt_v1.txt", encoding="utf-8").read()
 OUT = BASE + "/smoke_out"
 
 CATS = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]

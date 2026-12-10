@@ -38,13 +38,13 @@ For the visual fusion scripts and recorded results see
 [`p2-anomaly/scripts/`](p2-anomaly/scripts/). The Qwen protocol, evaluation scripts,
 predictions and reproducibility notes are in
 [`results/extensions/qwen/`](results/extensions/qwen/); its scores do not provide a
-pixel-level heatmap. Report source and reproducibility appendix are in
-[`docs/part3/report/`](docs/part3/report/).
+pixel-level heatmap. The final report and a guide to the supporting project notes are in
+[`docs/part3/`](docs/part3/).
 
 For a same-image qualitative comparison of the template baseline, AnomalyDINO and CLIP, see
-`Five_case_method_comparison.png` in the submission archive. The figure uses archived,
-score-verified DINOv2/CLIP maps. To regenerate it, first rebuild those maps from cached
-features with `scripts/rebuild_case_maps_from_cache.py`, then run
+[`five_case_method_comparison.png`](docs/part3/report/figures/five_case_method_comparison.png).
+The figure uses archived, score-verified DINOv2/CLIP maps. To regenerate it, first rebuild
+those maps from cached features with `scripts/rebuild_case_maps_from_cache.py`, then run
 `scripts/make_five_method_panel.py`; neither step changes the source cache.
 
 | Part | Method | Entry point |
@@ -140,19 +140,26 @@ grid or pixel heatmaps. The original experiments used an RTX A6000; they have no
 rerun as part of this README check.
 
 To reproduce the supplementary five-case candle comparison, obtain the VisA 1cls images,
-masks and archived 1-shot reference, then run from `p2-anomaly/`:
+masks, the 1-shot feature cache, and the archived score dumps. From `p2-anomaly/`, first
+rebuild the DINOv2/CLIP maps; the script checks each reconstructed image score against its
+archived prediction before writing any map:
 
 ```bash
-python scripts/make_case_decisions.py --data-root <VisA_pytorch>/1cls --out <output_dir>/five_case_comparison.png
+python scripts/rebuild_case_maps_from_cache.py \
+  --cache <FEATURE_CACHE> --scores results/part3/scores --out <VERIFIED_MAP_DIR>
+python scripts/make_five_method_panel.py \
+  --data-root <VisA_pytorch>/1cls --maps <VERIFIED_MAP_DIR> \
+  --out docs/part3/report/figures/five_case_method_comparison.png
 ```
 
-This recomputes the template baseline on CPU; DINOv2 and CLIP are archived image-level
-scores, not generated heatmaps. The samples are chosen by visual-arm outcome and the
-panel is qualitative, not a representative estimate of detection performance.
+The panel compares the input and ground-truth mask with the template, DINOv2 and CLIP maps.
+The template uses a centre crop; the visual encoders use full-frame maps. The five candle
+cases illustrate different decision outcomes and are not a representative estimate of
+detection performance. Per-map contrast is scaled independently for display.
 
 ## Notes
 
-- `scripts/remote_setup.sh` and `scripts/run_part2.sh` were written for a shared A6000 server
-  and contain that machine's paths (`/tmp/slv176`, `~/aiaa3201_p2`). Adjust them for another host.
+- `scripts/remote_setup.sh` and `scripts/run_part2.sh` are launch examples from the original
+  shared-server setup. Check their environment variables and paths before using them elsewhere.
 - New run outputs may be ignored by Git; selected metrics, score dumps and figures are
   archived under `p2-anomaly/results/` and `results/` in the repository.

@@ -5,8 +5,8 @@
 are split across several processes (scripts/run_grid_parallel.sh), each process produces its
 own pair; this stitches the raw files back into one table.
 
-    python merge_grid.py --out /tmp/slv176/grid/base_L12_final.json \
-        /tmp/slv176/grid/base_L12_p1.json /tmp/slv176/grid/base_L12_p2.json ...
+    python merge_grid.py --out results/part3/base_L12_final.json \
+        results/part3/base_L12_p1.json results/part3/base_L12_p2.json ...
 """
 
 import argparse

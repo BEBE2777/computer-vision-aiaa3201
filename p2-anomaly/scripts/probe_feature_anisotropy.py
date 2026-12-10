@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.join(ROOT, "src"))
 
 import p2common as C  # noqa: E402
 
-DATA = "/tmp/slv176/data/VisA_pytorch/1cls"
+DATA = "data/VisA_pytorch/1cls"
 
 
 def build(backbone, res, layers, prep):
@@ -27,7 +27,7 @@ def build(backbone, res, layers, prep):
     if backbone == "clip":
         from clip_core import LayerCLIP
         return LayerCLIP("ViT-B/16", "cuda", res, layers, pos_embedding_mode="interp",
-                         download_root="/data/disk1/home/slv176/models/clip",
+                         download_root="models/clip",
                          resize_mode=prep)
     from ad_core import LayerDINOv2
     return LayerDINOv2("dinov2_vits14", "cuda", res, layers)

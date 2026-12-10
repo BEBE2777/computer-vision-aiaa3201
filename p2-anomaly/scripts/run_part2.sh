@@ -9,22 +9,22 @@ TAG="${1:-calib20}"
 shift || true
 
 REPO="$HOME/aiaa3201_p2"
-VENV=/tmp/slv176/venv
-export DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2
+VENV=venv
+export DINOV2_HUB_DIR=third_party/dinov2
 export MPLBACKEND=Agg
 export PYTHONUNBUFFERED=1
 
 cd "$REPO/code/anomalydino"
-ln -sfn /tmp/slv176/results_VisA results_VisA
+ln -sfn results_VisA results_VisA
 
-mkdir -p /tmp/slv176/logs
-LOG=/tmp/slv176/logs/part2_${TAG}.log
+mkdir -p /tmp/aiaa3201/logs
+LOG=/tmp/aiaa3201/logs/part2_${TAG}.log
 echo "logging to $LOG"
 
 nohup "$VENV/bin/python" run_anomalydino.py \
   --dataset VisA \
   --model_name dinov2_vits14 \
-  --data_root /tmp/slv176/data/VisA_pytorch/1cls \
+  --data_root data/VisA_pytorch/1cls \
   --preprocess agnostic \
   --resolution 448 \
   --shots 1 2 4 8 \

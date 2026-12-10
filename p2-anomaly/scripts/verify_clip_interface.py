@@ -19,8 +19,8 @@ import torch
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 from clip_core import LayerCLIP  # noqa: E402
 
-ROOT = "/tmp/slv176/data/VisA_pytorch/1cls"
-DL = "/data/disk1/home/slv176/models/clip"
+ROOT = "data/VisA_pytorch/1cls"
+DL = "models/clip"
 
 m224 = LayerCLIP("ViT-B/16", device="cpu", resolution=224, layers=(12,),
                  pos_embedding_mode="native", download_root=DL)

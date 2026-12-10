@@ -10,7 +10,7 @@ manifest's true_label_for_eval_ONLY is never touched here (offline eval only).
 import os, sys, json, time, hashlib, argparse
 import torch
 
-BASE = "/data/disk2/home/qzheng610/qwen_work"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
 PROMPT = open(BASE + "/prompt_v1.txt", encoding="utf-8").read()
 
 C_OK = '{"decision":"OK","anomaly_score":0.0,"confidence":0.5,"defect_type":"unknown","evidence":"","regions":[]}'

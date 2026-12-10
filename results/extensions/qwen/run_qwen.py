@@ -5,16 +5,16 @@ normal references + the frozen prompt. Predictions, raw responses, failures, lat
 and GPU memory are saved per image. NO label/mask/filename-truth enters the prompt.
 
 Usage on GPU box:
-  PYTHONPATH=<pylibs> /tmp/slv176/venv/bin/python run_qwen.py \
+  PYTHONPATH=<pylibs> python run_qwen.py \
     --shots 1 2 4 8 --seeds 0 1 2 --out <run_dir>
 """
 import os, sys, json, time, hashlib, argparse, traceback
 import torch
 
-BASE = "/data/disk2/home/qzheng610/qwen_work"
-DATA = BASE + "/data/VisA_pytorch/1cls"
-REFS = BASE + "/refs_archive"
-PROMPT_PATH = BASE + "/prompt_v1.txt"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", BASE + "/data/VisA_pytorch/1cls")
+REFS = os.environ.get("QWEN_REFS_DIR", BASE + "/refs_archive")
+PROMPT_PATH = os.environ.get("QWEN_PROMPT_PATH", BASE + "/prompt_v1.txt")
 PROMPT = open(PROMPT_PATH, encoding="utf-8").read()
 PROMPT_SHA = hashlib.sha256(PROMPT.encode()).hexdigest()
 CATS = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]

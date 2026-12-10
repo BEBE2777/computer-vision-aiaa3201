@@ -401,7 +401,7 @@
       }
     }
   },
-  "source": "/data/disk2/home/slv176/aiaa3201_p2/results/part2_official/agg/summary_448.json",
+  "source": "p2-anomaly/results/part2_official/agg/summary_448.json",
   "config": {
     "backbone": "dinov2_vits14",
     "resolution": 448,

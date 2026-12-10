@@ -3,7 +3,11 @@ unavailable on this box). Usage: GPU_PASS=xxx python put_any.py <local> <remote>
 """
 import os, sys, base64, paramiko
 
-HOST, PORT, USER = "121.12.5.46", 10084, "qzheng610"
+HOST = os.environ.get("COURSE_SERVER_HOST")
+PORT = int(os.environ.get("COURSE_SERVER_PORT", "10084"))
+USER = os.environ.get("COURSE_SERVER_USER")
+if not HOST or not USER:
+    raise SystemExit("Set COURSE_SERVER_HOST and COURSE_SERVER_USER")
 local, remote = sys.argv[1], sys.argv[2]
 password = os.environ.get("GPU_PASS")
 if not password:
@@ -12,7 +16,8 @@ if not password:
 content = open(local, "rb").read()
 b64 = base64.b64encode(content).decode()
 client = paramiko.SSHClient()
-client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+client.load_system_host_keys()
+client.set_missing_host_key_policy(paramiko.RejectPolicy())
 client.connect(HOST, port=PORT, username=USER, password=password,
                timeout=20, allow_agent=False, look_for_keys=False)
 cmd = (f"mkdir -p $(dirname {remote}); echo {b64} | base64 -d > {remote}; "

@@ -10,8 +10,9 @@ shots>1 writes manifest_v5_s{S}_{shots}sh_{split}.json.
 """
 import argparse, json, os
 
-BASE = "/data/disk2/home/qzheng610/qwen_work"
-DATA = BASE + "/data/VisA_pytorch/1cls"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", BASE + "/data/VisA_pytorch/1cls")
+REFS_ROOT = os.environ.get("QWEN_REFS_DIR", BASE + "/refs_archive")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--seed", type=int, required=True)
@@ -27,7 +28,7 @@ entries = []
 ref_summary = {}
 for e in src["entries"]:
     cat = e["category"]
-    refj = json.load(open(f"{BASE}/refs_archive/{a.shots}shot_seed{a.seed}/{cat}_shot={a.shots}_seed={a.seed}.json"))
+    refj = json.load(open(f"{REFS_ROOT}/{a.shots}shot_seed{a.seed}/{cat}_shot={a.shots}_seed={a.seed}.json"))
     refs = refj["reference_files"]
     assert refs, f"empty refs for {cat}"
     assert len(refs) == a.shots, f"{cat}: got {len(refs)} refs, expected {a.shots}"
@@ -52,7 +53,7 @@ assert not missing, f"missing files: {missing[:3]}"
 # compare refs vs seed0 (informational)
 diff_cats = []
 for cat, refs in ref_summary.items():
-    s0 = json.load(open(f"{BASE}/refs_archive/1shot_seed0/{cat}_shot=1_seed=0.json"))["reference_files"]
+    s0 = json.load(open(f"{REFS_ROOT}/1shot_seed0/{cat}_shot=1_seed=0.json"))["reference_files"]
     if refs != s0:
         diff_cats.append(cat)
 print(f"refs differ from seed0 in {len(diff_cats)}/6 cats: {diff_cats}")

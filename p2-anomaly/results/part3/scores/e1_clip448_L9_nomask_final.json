@@ -533,9 +533,9 @@
   },
   "config": {
     "name": "e1_clip448_L9_nomask",
-    "data_root": "/tmp/slv176/data/VisA_pytorch/1cls",
-    "cache": "/data/disk1/home/slv176/featcache32",
-    "out": "/tmp/slv176/grid",
+    "data_root": "VisA_pytorch/1cls",
+    "cache": "${PROJECT_ROOT}/featcache32",
+    "out": "${SCRATCH_ROOT}/grid",
     "backbone": "clip",
     "model": "ViT-B/16",
     "resolution": 448,
@@ -543,7 +543,7 @@
       9
     ],
     "pos_embedding_mode": "interp",
-    "clip_download_root": "/data/disk1/home/slv176/models/clip",
+    "clip_download_root": "${PROJECT_ROOT}/models/clip",
     "clip_resize_mode": "short_edge",
     "use_mask": false,
     "fusion": "single",

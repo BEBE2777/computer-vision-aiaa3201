@@ -1,12 +1,12 @@
 #!/bin/bash
 # Part 3 step 2 smoke test, CLIP side (fp32 weights after dtype fix).
 set -u
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
-CACHE=/data/disk1/home/slv176/featcache32
-OUT=/tmp/slv176/grid
-LOG=/tmp/slv176/grid/smoke_clip.log
+cd . || exit 1
+PY=python
+export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
+CACHE=cache/featcache32
+OUT=results/part3
+LOG=results/part3/smoke_clip.log
 : > "$LOG"
 
 run() {
@@ -20,4 +20,4 @@ run smoke_clip448_nomask --backbone clip --resolution 448 --no_mask
 run smoke_clip224_nomask --backbone clip --resolution 224 --no_mask
 
 echo "ALL_CLIP_DONE" >> "$LOG"
-touch /tmp/slv176/grid/SMOKE_CLIP_DONE
+touch results/part3/SMOKE_CLIP_DONE

@@ -1,23 +1,25 @@
 #!/bin/bash
-# Stage 2: the --no-save_examples path crashes in create_sample_plots (missing per-object dir),
+# ARCHIVED: historical run script; all required cells are now complete.
+# Do not launch on a shared GPU without adapting paths and obtaining a slot.
+# Original note: the --no-save_examples path crashed in create_sample_plots (missing per-object dir),
 # so use the fork's default (save_examples=True), identical to the 4-shot seed-0 run.
 set -u
-WORK=/tmp/qzheng610_p2
+WORK=${SCRATCH_ROOT:-/tmp/aiaa3201_student}
 cd "$WORK" || exit 1
-export DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2
+export DINOV2_HUB_DIR=third_party/dinov2
 export MPLBACKEND=Agg
 export OMP_NUM_THREADS=1
 export PYTHONUNBUFFERED=1
-export HOME=/data/disk1/home/qzheng610
+export HOME=${PROJECT_HOME:-$HOME}
 
-PY=/tmp/slv176/venv/bin/python
-SC=/data/disk1/home/slv176/aiaa3201_p2/code/anomalydino/run_anomalydino.py
+PY=python
+SC=./code/anomalydino/run_anomalydino.py
 TAG=calib20r2
 LOGD="$WORK/logs"
 mkdir -p "$LOGD"
 rm -f "$LOGD/ALL_DONE"
 
-COMMON="--dataset VisA --model_name dinov2_vits14 --data_root /tmp/slv176/data/VisA_pytorch/1cls --preprocess agnostic --resolution 448 --calib_exclude 20 --eval_clf --no-eval_segm --faiss_on_cpu --warmup_iters 3 --refs_dump --tag $TAG --save_examples"
+COMMON="--dataset VisA --model_name dinov2_vits14 --data_root data/VisA_pytorch/1cls --preprocess agnostic --resolution 448 --calib_exclude 20 --eval_clf --no-eval_segm --faiss_on_cpu --warmup_iters 3 --refs_dump --tag $TAG --save_examples"
 
 stamp() { date '+%F %T'; }
 

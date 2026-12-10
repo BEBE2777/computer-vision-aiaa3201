@@ -13,21 +13,20 @@
 #   bash scripts/run_dumps.sh            # all 12 cells x 2 backbones, 4 at a time
 #   N_JOBS=1 bash scripts/run_dumps.sh   # serial (if the node is busy)
 #
-# Output: /tmp/slv176/grid/scores/e1_{dinov2,clip}*_s{shot}_seed{seed}.json  (COPY BACK)
+# Output: results/part3/scores/e1_{dinov2,clip}*_s{shot}_seed{seed}.json  (COPY BACK)
 
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-OUT=/tmp/slv176/grid/scores
-LOG=/tmp/slv176/logs/dumps
-CACHE=/data/disk1/home/slv176/featcache32
-DATA=/tmp/slv176/data/VisA_pytorch/1cls
-[ -d "$DATA" ] || DATA=/data/disk1/home/slv176/data/VisA_pytorch/1cls
+cd . || exit 1
+PY=python
+OUT=results/part3/scores
+LOG=${LOG_DIR:-results/part3/logs/dumps}
+CACHE=cache/featcache32
+DATA=${VISA_ROOT:-data/VisA_pytorch/1cls}
 N_JOBS=${N_JOBS:-4}
 ARM=${ARM:-both}          # both | dinov2 | clip
 SHOTS=${SHOTS:-"1 2 4 8"} # subset for a quicker pass over fewer cells
 
 mkdir -p "$OUT" "$LOG"
-export DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2 PYTHONUNBUFFERED=1
+export DINOV2_HUB_DIR=third_party/dinov2 PYTHONUNBUFFERED=1
 
 dino() {  # $1 shot, $2 seed
     local name="e1_dino448_nomask_s$1_seed$2"
@@ -40,7 +39,7 @@ dino() {  # $1 shot, $2 seed
 clip() {  # $1 shot, $2 seed
     local name="e1_clip448_L9_nomask_s$1_seed$2"
     $PY scripts/dump_scores.py --name "$name" --backbone clip --layers 9 \
-        --clip_resize_mode short_edge --clip_download_root /data/disk1/home/slv176/models/clip \
+        --clip_resize_mode short_edge --clip_download_root models/clip \
         --no_mask --data_root "$DATA" --cache "$CACHE" --out "$OUT" --shot "$1" --seed "$2" \
         > "$LOG/$name.log" 2>&1
     echo "done $name exit=$?"

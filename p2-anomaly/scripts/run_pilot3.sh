@@ -1,11 +1,11 @@
 #!/bin/bash
 # Pilot round 3: layer + native-resolution checks under the controlled short_edge prep.
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
-CACHE=/data/disk1/home/slv176/featcache32
-OUT=/tmp/slv176/grid
-LOG=/tmp/slv176/grid/pilot3.log
+cd . || exit 1
+PY=python
+export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
+CACHE=cache/featcache32
+OUT=results/part3
+LOG=results/part3/pilot3.log
 : > "$LOG"
 
 one () {
@@ -23,4 +23,4 @@ echo "########## anisotropy ##########" >> "$LOG"
 $PY scripts/probe_feature_anisotropy.py >> "$LOG" 2>&1
 
 echo "ALL_PILOT3_DONE" >> "$LOG"
-touch /tmp/slv176/grid/PILOT3_DONE
+touch results/part3/PILOT3_DONE

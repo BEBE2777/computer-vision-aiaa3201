@@ -1,6 +1,6 @@
 #!/bin/bash
 # Wait for model download, verify shards, then run the GPU smoke test (1-shot, 2 per class).
-BASE=/data/disk2/home/qzheng610/qwen_work
+BASE=${QWEN_WORK_DIR:-$HOME/qwen_work}
 MODEL=$BASE/qwen2vl2b_local
 LOG=$BASE/auto_smoke.log
 exec > "$LOG" 2>&1
@@ -23,7 +23,7 @@ sz1=$(stat -c %s "$S1" 2>/dev/null || echo 0)
 if [ "$sz1" -ne 3988609112 ]; then echo "MODEL INCOMPLETE s1=$sz1"; exit 1; fi
 
 # sanity check tokenizer + config
-V=/tmp/slv176/venv/bin/python
+V=python
 export PYTHONPATH=$BASE/pylibs
 $V -c "import json; json.load(open('$MODEL/tokenizer.json')); json.load(open('$MODEL/vocab.json')); print('tokenizer OK')" || exit 2
 

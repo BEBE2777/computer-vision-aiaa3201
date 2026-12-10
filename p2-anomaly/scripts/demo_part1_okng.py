@@ -42,7 +42,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data_root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--data_root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--category", default="chewinggum")
     ap.add_argument("--shot", type=int, default=1)
     ap.add_argument("--seed", type=int, default=0)

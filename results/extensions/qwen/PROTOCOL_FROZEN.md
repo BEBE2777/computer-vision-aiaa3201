@@ -9,7 +9,7 @@
 
 ## 数据与参考图（与 DINO 基线同源）
 - VisA 官方 1cls split，六类：candle(200), capsules(160), cashew(150), chewinggum(150), fryum(150), pipe_fryum(150)，共 960 测试图/评测单元。
-- 数据来源：课程 GPU box `/data/disk1/shared/aiaa3201/project2_anomaly/VisA` + 官方 `split_csv/1cls.csv`，在 GPU box 上重建 1cls 布局（symlink 图像 + 二值化 mask）。
+- 数据来源：课程 GPU box `VisA` + 官方 `split_csv/1cls.csv`，在 GPU box 上重建 1cls 布局（symlink 图像 + 二值化 mask）。
 - 参考图：直接使用仓库归档 `results/part2/refs/`，**不重新采样**。
 - **一致性已验证**：重建数据的 `pool[seed*shot:(seed+1)*shot]` 与归档 `reference_files` 在 72/72 个 category×shot×seed 组合上完全一致（见 `smoke/verify_refs.log`）。
 - 每类前 20 张正常训练图为留出的校准图，不进入参考池，也不进入 VLM 上下文。
@@ -26,7 +26,7 @@
 
 ## 模型（冻结）
 - `Qwen/Qwen2-VL-2B-Instruct`，bfloat16，单张 A6000 48GB。
-- 数据集 checkpoint 通过 hf-mirror 下载到 GPU box `/data/disk2/home/qzheng610/qwen_work/qwen2vl2b_local`。
+- 数据集 checkpoint 通过 hf-mirror 下载到 GPU box `${PROJECT_ROOT}/qwen2vl2b_local`。
 - 解码：`do_sample=False`（贪心），`max_new_tokens=256`，无 temperature/top-p 调整。
 - 视觉输入：Qwen2-VL 原生动态分辨率，processor 默认 `min_pixels/max_pixels`。
 

@@ -1,8 +1,8 @@
 #!/bin/bash
-# Run on the course GPU box (121.12.5.46) as qzheng610.
+# Run on your assigned GPU server.
 # Builds an isolated venv with CUDA torch + Qwen deps.
 set -e
-BASE=/data/disk1/home/qzheng610/qwen_env
+BASE=${QWEN_ENV_DIR:-"$HOME/qwen_env"}
 mkdir -p "$BASE"
 python3 -m venv "$BASE"
 PIP="$BASE/bin/pip"

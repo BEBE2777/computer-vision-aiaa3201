@@ -1,5 +1,5 @@
 calib_exclude: 20
-data_root: /tmp/slv176/data/VisA_pytorch/1cls
+data_root: VisA_pytorch/1cls
 dataset: VisA
 device: cuda:0
 eval_clf: true

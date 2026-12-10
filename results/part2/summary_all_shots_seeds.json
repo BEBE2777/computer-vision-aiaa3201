@@ -15,13 +15,13 @@
   "part3": "NOT run. No cached-grid / fusion numbers are included here.",
   "eval_segm": "not used anywhere (official segmentation eval needs ~11 GB RAM and was avoided)",
   "pixel_auroc_source": "eval_maps.py / eval_perseed.py protocol: patch-distance map -> 448 bilinear -> gaussian sigma 4; image score = mean of top 1% of the raw map",
-  "note_on_location": "/tmp/slv176 is owned by slv176 and not writable by qzheng610, so the new runs were written under /tmp/qzheng610_p2 with tag calib20r2. Existing seed-0 results were only read.",
+  "note_on_location": "${SCRATCH_ROOT} is owned by courseuser and not writable by student, so the new runs were written under ${SCRATCH_ROOT} with tag calib20r2. Existing seed-0 results were only read.",
   "cells": {
     "1-0": {
       "shot": 1,
       "seed": 0,
       "status": "pre-existing seed-0 result",
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20",
       "image_auroc_pct": 94.6172,
       "pixel_auroc_pct": 98.0238,
       "per_category": {
@@ -61,7 +61,7 @@
       "shot": 1,
       "seed": 1,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 93.5756,
       "pixel_auroc_pct": 98.0696,
       "per_category": {
@@ -101,7 +101,7 @@
       "shot": 1,
       "seed": 2,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 95.6311,
       "pixel_auroc_pct": 98.1497,
       "per_category": {
@@ -141,7 +141,7 @@
       "shot": 2,
       "seed": 0,
       "status": "pre-existing seed-0 result",
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
       "image_auroc_pct": 94.7028,
       "pixel_auroc_pct": 98.231,
       "per_category": {
@@ -181,7 +181,7 @@
       "shot": 2,
       "seed": 1,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 95.8172,
       "pixel_auroc_pct": 98.2961,
       "per_category": {
@@ -221,7 +221,7 @@
       "shot": 2,
       "seed": 2,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 95.4561,
       "pixel_auroc_pct": 98.1338,
       "per_category": {
@@ -261,7 +261,7 @@
       "shot": 4,
       "seed": 0,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 95.8361,
       "pixel_auroc_pct": 98.3982,
       "per_category": {
@@ -301,7 +301,7 @@
       "shot": 4,
       "seed": 1,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 95.9017,
       "pixel_auroc_pct": 98.3227,
       "per_category": {
@@ -341,7 +341,7 @@
       "shot": 4,
       "seed": 2,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 96.7178,
       "pixel_auroc_pct": 98.371,
       "per_category": {
@@ -381,7 +381,7 @@
       "shot": 8,
       "seed": 0,
       "status": "pre-existing seed-0 result",
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_xcheck",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_xcheck",
       "image_auroc_pct": 96.2206,
       "pixel_auroc_pct": 98.4651,
       "per_category": {
@@ -421,7 +421,7 @@
       "shot": 8,
       "seed": 1,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 97.4217,
       "pixel_auroc_pct": 98.4838,
       "per_category": {
@@ -461,7 +461,7 @@
       "shot": 8,
       "seed": 2,
       "status": "new run (this session)",
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
       "image_auroc_pct": 96.205,
       "pixel_auroc_pct": 98.4561,
       "per_category": {

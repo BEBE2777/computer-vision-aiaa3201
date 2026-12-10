@@ -124,7 +124,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tables", default="results/tables/metrics.json")
     ap.add_argument("--part2-run", default=None)
-    ap.add_argument("--root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--out", default="results/figs")
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()

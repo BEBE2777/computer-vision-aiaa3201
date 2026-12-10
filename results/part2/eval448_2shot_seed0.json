@@ -1,7 +1,7 @@
 {
   "shot": 2,
   "seed": 0,
-  "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
+  "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
   "mean_image_auroc": 0.9470277777777777,
   "mean_pixel_auroc": 0.9823103257512242,
   "per_category": {

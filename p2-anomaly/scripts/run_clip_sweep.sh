@@ -1,12 +1,12 @@
 #!/bin/bash
 # CLIP layer sweep at 448 (pilot: which block carries usable dense features?)
 set -u
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
-CACHE=/data/disk1/home/slv176/featcache32
-OUT=/tmp/slv176/grid
-LOG=/tmp/slv176/grid/clip_layer_sweep.log
+cd . || exit 1
+PY=python
+export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
+CACHE=cache/featcache32
+OUT=results/part3
+LOG=results/part3/clip_layer_sweep.log
 : > "$LOG"
 
 for L in 6 9; do
@@ -18,4 +18,4 @@ for L in 6 9; do
 done
 
 echo "ALL_SWEEP_DONE" >> "$LOG"
-touch /tmp/slv176/grid/SWEEP_DONE
+touch results/part3/SWEEP_DONE

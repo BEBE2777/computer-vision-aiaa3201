@@ -14,7 +14,7 @@ Sources
 Usage
 -----
 python make_tables.py --part1 results/part1_template --part2-stage results_VisA/dinov2_vits14_448 \
-    --part2 calib20 --grid "Multi-block fusion=/tmp/slv176/grid/fuse_final.json" --out results/tables
+    --part2 calib20 --grid "Multi-block fusion=results/part3/fuse_final.json" --out results/tables
 """
 
 import argparse

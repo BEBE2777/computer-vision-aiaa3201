@@ -2,20 +2,20 @@
 # Rebuild VisA 1cls layout on the GPU box from the course's original VisA + official 1cls.csv,
 # then verify that reference filenames match the archived refs exactly.
 set -e
-LOG=/data/disk2/home/qzheng610/qwen_work/build_data.log
+LOG=${QWEN_WORK_DIR:-$HOME/qwen_work}/build_data.log
 exec > "$LOG" 2>&1
 echo "START $(date)"
 
-SRC=/data/disk1/shared/aiaa3201/project2_anomaly/VisA
-DST=/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls
+SRC=VisA
+DST=${QWEN_WORK_DIR:-$HOME/qwen_work}/data/VisA_pytorch/1cls
 CSV=$SRC/split_csv/1cls.csv
-REFS=/data/disk2/home/qzheng610/qwen_work/refs_archive
+REFS=${QWEN_WORK_DIR:-$HOME/qwen_work}/refs_archive
 
 mkdir -p "$DST"
 
 # Copy only the 6 categories we need; images via symlink is fine (source is read-only and stable),
 # masks copied + binarised. Use the same logic as p2-anomaly/prepare_visa.py.
-/tmp/slv176/venv/bin/python - "$CSV" "$SRC" "$DST" <<'PY'
+python - "$CSV" "$SRC" "$DST" <<'PY'
 import csv, os, sys, numpy as np
 from PIL import Image
 csv_path, src, dst = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -51,7 +51,7 @@ PY
 
 echo "=== verify refs match archive ==="
 # copy local archived refs to server for exact comparison (done separately); here compute from data
-/tmp/slv176/venv/bin/python - "$DST" <<'PY'
+python - "$DST" <<'PY'
 import os, sys, json
 root=sys.argv[1]
 cats=["candle","capsules","cashew","chewinggum","fryum","pipe_fryum"]

@@ -1,6 +1,6 @@
 {
   "model_id": "Qwen/Qwen2-VL-2B-Instruct",
-  "model_dir": "C:/Users/qzheng/.cache/huggingface/hub/qwen2vl2b_local",
+  "model_dir": "~/.cache/huggingface/hub/qwen2vl2b_local",
   "device": "cpu",
   "dtype": "float32",
   "prompt_sha256": "596118ac764bc609c0e2885fdc09964898e26a171a20f6d4e4ac49eeb64a87af",
@@ -28,12 +28,12 @@
       "anomaly_score": 0.0,
       "decision": "OK",
       "reference_paths": [
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_0.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_1.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_2.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_3.png"
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_0.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_1.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_2.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_3.png"
       ],
-      "query_path": "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\query_good_4.png",
+      "query_path": "results\\extensions\\qwen\\smoke\\synth\\query_good_4.png",
       "query_sha256": "eac90907dd03e92fa83e4616cd3fd88280c7af3c7929f9b2e93ba1f41fd14cc2",
       "input_token_count": 1692
     },
@@ -55,12 +55,12 @@
       "anomaly_score": 0.0,
       "decision": "OK",
       "reference_paths": [
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_0.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_1.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_2.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_4_3.png"
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_0.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_1.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_2.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_4_3.png"
       ],
-      "query_path": "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\query_bad_4.png",
+      "query_path": "results\\extensions\\qwen\\smoke\\synth\\query_bad_4.png",
       "query_sha256": "f5b2e03c661cf2491a7c296dc3793fd28cce21494a012e6a3e641286b1a6917b",
       "input_token_count": 1692
     },
@@ -82,16 +82,16 @@
       "anomaly_score": 0.0,
       "decision": "OK",
       "reference_paths": [
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_0.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_1.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_2.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_3.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_4.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_5.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_6.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_7.png"
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_0.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_1.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_2.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_3.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_4.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_5.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_6.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_7.png"
       ],
-      "query_path": "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\query_good_8.png",
+      "query_path": "results\\extensions\\qwen\\smoke\\synth\\query_good_8.png",
       "query_sha256": "eac90907dd03e92fa83e4616cd3fd88280c7af3c7929f9b2e93ba1f41fd14cc2",
       "input_token_count": 2740
     },
@@ -113,16 +113,16 @@
       "anomaly_score": 0.0,
       "decision": "OK",
       "reference_paths": [
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_0.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_1.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_2.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_3.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_4.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_5.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_6.png",
-        "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\ref_8_7.png"
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_0.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_1.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_2.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_3.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_4.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_5.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_6.png",
+        "results\\extensions\\qwen\\smoke\\synth\\ref_8_7.png"
       ],
-      "query_path": "C:\\Users\\qzheng\\Desktop\\computer_vision\\final_projects\\aiaa3201_repo\\results\\extensions\\qwen\\smoke\\synth\\query_bad_8.png",
+      "query_path": "results\\extensions\\qwen\\smoke\\synth\\query_bad_8.png",
       "query_sha256": "f5b2e03c661cf2491a7c296dc3793fd28cce21494a012e6a3e641286b1a6917b",
       "input_token_count": 2740
     }

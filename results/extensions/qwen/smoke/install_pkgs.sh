@@ -1,8 +1,8 @@
 #!/bin/bash
 # Install Qwen deps into an isolated target dir, reusing the venv's existing torch.
-V=/tmp/slv176/venv/bin/python
-TARGET=/data/disk2/home/qzheng610/qwen_work/pylibs
-LOG=/data/disk2/home/qzheng610/qwen_work/pkgs.log
+V=python
+TARGET=${QWEN_WORK_DIR:-$HOME/qwen_work}/pylibs
+LOG=${QWEN_WORK_DIR:-$HOME/qwen_work}/pkgs.log
 exec > "$LOG" 2>&1
 echo "START $(date)"
 mkdir -p "$TARGET"

@@ -3,7 +3,7 @@
     "1-0": {
       "shot": 1,
       "seed": 0,
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20",
       "mean_image_auroc": 0.9461722222222222,
       "mean_pixel_auroc": 0.9802379615229914,
       "per_category": {
@@ -42,7 +42,7 @@
     "1-1": {
       "shot": 1,
       "seed": 1,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9357555555555556,
       "mean_pixel_auroc": 0.9806960334180949,
       "per_category": {
@@ -81,7 +81,7 @@
     "1-2": {
       "shot": 1,
       "seed": 2,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/1-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.956311111111111,
       "mean_pixel_auroc": 0.9814973599161242,
       "per_category": {
@@ -120,7 +120,7 @@
     "2-0": {
       "shot": 2,
       "seed": 0,
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_xcheck",
       "mean_image_auroc": 0.9470277777777777,
       "mean_pixel_auroc": 0.9823103257512242,
       "per_category": {
@@ -159,7 +159,7 @@
     "2-1": {
       "shot": 2,
       "seed": 1,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9581722222222222,
       "mean_pixel_auroc": 0.9829605769935933,
       "per_category": {
@@ -198,7 +198,7 @@
     "2-2": {
       "shot": 2,
       "seed": 2,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/2-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9545611111111111,
       "mean_pixel_auroc": 0.9813378643103766,
       "per_category": {
@@ -237,7 +237,7 @@
     "4-0": {
       "shot": 4,
       "seed": 0,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.958361111111111,
       "mean_pixel_auroc": 0.9839823334452725,
       "per_category": {
@@ -276,7 +276,7 @@
     "4-1": {
       "shot": 4,
       "seed": 1,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9590166666666667,
       "mean_pixel_auroc": 0.983227296375705,
       "per_category": {
@@ -315,7 +315,7 @@
     "4-2": {
       "shot": 4,
       "seed": 2,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/4-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9671777777777777,
       "mean_pixel_auroc": 0.9837104347810319,
       "per_category": {
@@ -354,7 +354,7 @@
     "8-0": {
       "shot": 8,
       "seed": 0,
-      "run_dir": "/tmp/slv176/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_xcheck",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_xcheck",
       "mean_image_auroc": 0.9622055555555556,
       "mean_pixel_auroc": 0.9846506528246158,
       "per_category": {
@@ -393,7 +393,7 @@
     "8-1": {
       "shot": 8,
       "seed": 1,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9742166666666666,
       "mean_pixel_auroc": 0.984837855054832,
       "per_category": {
@@ -432,7 +432,7 @@
     "8-2": {
       "shot": 8,
       "seed": 2,
-      "run_dir": "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
+      "run_dir": "${SCRATCH_ROOT}/results_VisA/dinov2_vits14_448/8-shot_preprocess=agnostic_calib20r2",
       "mean_image_auroc": 0.9620500000000001,
       "mean_pixel_auroc": 0.984561181669599,
       "per_category": {

@@ -6,10 +6,10 @@
 #   3. score maps for those cases -> heatmap panel
 #   4. two-backbone error taxonomy (visual half; the VLM column is filled in later)
 #   5. main tables (Part 1 / Part 2 official / DINO no-mask / CLIP) + AUROC-vs-shots curves
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-export OMP_NUM_THREADS=1 MPLBACKEND=Agg PYTHONUNBUFFERED=1 DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2
-W=/tmp/slv176/grid
+cd . || exit 1
+PY=python
+export OMP_NUM_THREADS=1 MPLBACKEND=Agg PYTHONUNBUFFERED=1 DINOV2_HUB_DIR=third_party/dinov2
+W=results/part3
 S=$W/scores
 LOG=$W/stage4.log
 mkdir -p "$S" "$W/figs"
@@ -68,7 +68,7 @@ echo "exit=$? tables" >> "$LOG"
 $PY make_figures.py --tables "$W/tables/metrics.json" --out "$W/figs" >> "$LOG" 2>&1
 echo "exit=$? curves" >> "$LOG"
 
-tar czf /tmp/slv176/stage4_artifacts.tgz -C "$W" tables figs error_taxonomy.md error_cases.csv \
+tar czf /tmp/aiaa3201/stage4_artifacts.tgz -C "$W" tables figs error_taxonomy.md error_cases.csv \
     scores >> "$LOG" 2>&1
 echo "exit=$? tar" >> "$LOG"
 

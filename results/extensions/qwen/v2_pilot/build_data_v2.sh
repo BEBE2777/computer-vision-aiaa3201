@@ -2,15 +2,15 @@
 # v2 pilot: rebuild a LEAN VisA 1cls layout (symlinks only, NO masks — this pilot
 # needs no pixel-level GT). Same CSV logic as the v1 build_data.sh.
 set -e
-LOG=/data/disk2/home/qzheng610/qwen_work/build_data_v2.log
+LOG=${QWEN_WORK_DIR:-$HOME/qwen_work}/build_data_v2.log
 exec > "$LOG" 2>&1
 echo "START $(date)"
-SRC=/data/disk1/shared/aiaa3201/project2_anomaly/VisA
-DST=/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls
+SRC=VisA
+DST=${QWEN_WORK_DIR:-$HOME/qwen_work}/data/VisA_pytorch/1cls
 CSV=$SRC/split_csv/1cls.csv
 
 mkdir -p "$DST"
-/tmp/slv176/venv/bin/python - "$CSV" "$SRC" "$DST" <<'PY'
+python - "$CSV" "$SRC" "$DST" <<'PY'
 import csv, os, sys
 csv_path, src, dst = sys.argv[1], sys.argv[2], sys.argv[3]
 cats = ["candle","capsules","cashew","chewinggum","fryum","pipe_fryum"]

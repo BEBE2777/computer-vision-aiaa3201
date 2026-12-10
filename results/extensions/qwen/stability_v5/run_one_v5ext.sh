@@ -10,9 +10,9 @@
 set -u
 SHOTS=$1
 SEED=$2
-BASE=/data/disk2/home/qzheng610/qwen_work
+BASE=${QWEN_WORK_DIR:-$HOME/qwen_work}
 OUTDIR=/dev/shm/v5ext_out
-V=/tmp/slv176/venv/bin/python
+V=python
 export PYTHONPATH=$BASE/pylibs
 cd $BASE/v2 || exit 1
 mkdir -p $OUTDIR/logs

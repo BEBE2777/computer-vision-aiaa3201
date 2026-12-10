@@ -255,9 +255,9 @@ def run(args):
 def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument("--name", required=True)
-    p.add_argument("--data_root", default="/tmp/slv176/data/VisA_pytorch/1cls")
-    p.add_argument("--cache", default="/tmp/slv176/featcache")
-    p.add_argument("--out", default="/tmp/slv176/grid")
+    p.add_argument("--data_root", default="data/VisA_pytorch/1cls")
+    p.add_argument("--cache", default="cache/featcache")
+    p.add_argument("--out", default="results/part3")
     p.add_argument("--backbone", default="dinov2", choices=["dinov2", "clip"],
                    help="visual backbone for E1 (default: official-compatible DINOv2)")
     p.add_argument("--model", default=None,
@@ -266,7 +266,7 @@ def parse_args():
     p.add_argument("--layers", nargs="+", type=int, default=[12])
     p.add_argument("--pos_embedding_mode", default="interp", choices=["native", "interp"],
                    help="CLIP positional embedding for non-native resolution")
-    p.add_argument("--clip_download_root", default="/data/disk1/home/slv176/models/clip")
+    p.add_argument("--clip_download_root", default="models/clip")
     p.add_argument("--clip_resize_mode", default="short_edge_crop",
                    choices=["short_edge_crop", "squash", "short_edge"],
                    help="CLIP preprocessing: official short-edge+centre-crop, squash the "

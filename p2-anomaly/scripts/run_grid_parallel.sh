@@ -13,10 +13,10 @@ LAYERS=${1:?layers}; shift
 FUSION=${1:?fusion}; shift
 
 PROJ=$(cd "$(dirname "$0")/.." && pwd)
-PY=${PY:-/tmp/slv176/venv/bin/python}
-OUT=${OUT:-/tmp/slv176/grid}
-LOGS=${LOGS:-/tmp/slv176/logs}
-export DINOV2_HUB_DIR=${DINOV2_HUB_DIR:-/tmp/slv176/third_party/dinov2}
+PY=${PY:-python}
+OUT=${OUT:-results/part3}
+LOGS=${LOGS:-/tmp/aiaa3201/logs}
+export DINOV2_HUB_DIR=${DINOV2_HUB_DIR:-third_party/dinov2}
 export MPLBACKEND=Agg OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 mkdir -p "$OUT" "$LOGS"
 

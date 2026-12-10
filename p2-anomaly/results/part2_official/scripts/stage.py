@@ -1,14 +1,14 @@
-"""Stage the deliverables for upload (server side)."""
-import csv, json, os, shutil, subprocess
+"""Stage archived Part 2 metrics. Existing output is never overwritten."""
+import csv, json, os, subprocess
 
-AGG = "/tmp/qzheng610_p2/agg"
-BASE = "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448"
-UP = "/tmp/qzheng610_p2/upload/p2_anomaly_part2_results"
-LOGS = "/tmp/qzheng610_p2/logs"
+AGG = os.environ.get("AGG_DIR", "agg")
+BASE = os.environ.get("RUNS_DIR", "results_VisA/dinov2_vits14_448")
+UP = os.environ.get("STAGE_DIR", "upload/p2_anomaly_part2_results")
+LOGS = os.environ.get("LOG_DIR", "logs")
 SHOTS, SEEDS = [1, 2, 4, 8], [0, 1, 2]
 
-if os.path.isdir("/tmp/qzheng610_p2/upload"):
-    shutil.rmtree("/tmp/qzheng610_p2/upload")
+if os.path.exists(UP):
+    raise SystemExit(f"Refusing to overwrite existing staged output: {UP}")
 for d in ("metrics", "refs", "logs", "args", "selected_heatmaps"):
     os.makedirs(os.path.join(UP, d), exist_ok=True)
 
@@ -68,8 +68,8 @@ meta = {
     "eval_segm": "not used anywhere (official segmentation eval needs ~11 GB RAM and was avoided)",
     "pixel_auroc_source": "eval_maps.py / eval_perseed.py protocol: patch-distance map -> 448 bilinear -> "
                           "gaussian sigma 4; image score = mean of top 1% of the raw map",
-    "note_on_location": "/tmp/slv176 is owned by slv176 and not writable by qzheng610, so the new runs were "
-                        "written under /tmp/qzheng610_p2 with tag calib20r2. Existing seed-0 results were only read.",
+    "note_on_location": "/tmp/aiaa3201 is owned by courseuser and not writable by student, so the new runs were "
+                        "written under /tmp/aiaa3201_student with tag calib20r2. Existing seed-0 results were only read.",
     "cells": json_cells,
     "per_shot_mean_std": per_shot,
 }
@@ -136,7 +136,7 @@ for d in ("metrics", "refs", "logs", "args", "selected_heatmaps"):
     n = sum(len(f) for _, _, f in os.walk(p))
     sz = subprocess.run(["du", "-sh", p], capture_output=True, text=True).stdout.split()[0]
     print("%-18s %3d files  %s" % (d, n, sz))
-subprocess.run(["tar", "czf", "/tmp/qzheng610_p2/upload.tgz", "-C", "/tmp/qzheng610_p2/upload",
+subprocess.run(["tar", "czf", "/tmp/aiaa3201_student/upload.tgz", "-C", "/tmp/aiaa3201_student/upload",
                 "p2_anomaly_part2_results"], check=True)
-print("tarball MB:", os.path.getsize("/tmp/qzheng610_p2/upload.tgz") // 1024 // 1024)
+print("tarball MB:", os.path.getsize("/tmp/aiaa3201_student/upload.tgz") // 1024 // 1024)
 print(open(os.path.join(UP, "metrics", "summary_all_shots_seeds.csv")).read())

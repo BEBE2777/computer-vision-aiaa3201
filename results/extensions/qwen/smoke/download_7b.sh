@@ -1,6 +1,6 @@
 #!/bin/bash
 # Download Qwen2-VL-7B-Instruct to server, parallel shards via curl -C - (resumable).
-BASE=/data/disk2/home/qzheng610/qwen_work
+BASE=${QWEN_WORK_DIR:-$HOME/qwen_work}
 DST=$BASE/qwen2vl7b_local
 LOG=$BASE/dl7b.log
 mkdir -p "$DST"
@@ -25,5 +25,5 @@ done
 wait
 echo "ALL_SHARDS_DONE $(date)"
 # verify tokenizer json valid
-/tmp/slv176/venv/bin/python -c "import json;json.load(open('$DST/tokenizer.json'));json.load(open('$DST/vocab.json'));json.load(open('$DST/model.safetensors.index.json'));print('JSON_OK')"
+python -c "import json;json.load(open('$DST/tokenizer.json'));json.load(open('$DST/vocab.json'));json.load(open('$DST/model.safetensors.index.json'));print('JSON_OK')"
 echo "EXIT=0 $(date)"

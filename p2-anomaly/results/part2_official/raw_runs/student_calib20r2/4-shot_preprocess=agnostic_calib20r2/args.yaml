@@ -1,11 +1,11 @@
 calib_exclude: 20
-data_root: /tmp/slv176/data/VisA_pytorch/1cls
+data_root: VisA_pytorch/1cls
 dataset: VisA
 device: cuda:0
 eval_clf: true
 eval_segm: false
 faiss_on_cpu: true
-just_seed: 0
+just_seed: 2
 k_neighbors: 1
 knn_metric: L2_normalized
 mask_ref_images: false
@@ -16,7 +16,9 @@ refs_dump: true
 resolution: 448
 save_examples: true
 shots:
+- 1
 - 2
+- 4
 - 8
-tag: xcheck
+tag: calib20r2
 warmup_iters: 3

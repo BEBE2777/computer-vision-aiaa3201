@@ -19,12 +19,12 @@ import numpy as np
 import cv2
 from scipy.ndimage import gaussian_filter
 
-SRC = "/data/disk1/home/slv176/aiaa3201_p2/src"
+SRC = "./src"
 sys.path.insert(0, SRC)
 import p2common as C  # noqa: E402
 
-TREES = ["/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448",
-         "/tmp/slv176/results_VisA/dinov2_vits14_448"]
+TREES = ["/tmp/aiaa3201_student/results_VisA/dinov2_vits14_448",
+         "results_VisA/dinov2_vits14_448"]
 SHOTS = [1, 2, 4, 8]
 SEEDS = [0, 1, 2]
 
@@ -89,8 +89,8 @@ def check_refs(run_dir, shot, seed, root, cats):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default="/tmp/slv176/data/VisA_pytorch/1cls")
-    ap.add_argument("--out", default="/tmp/qzheng610_p2/agg")
+    ap.add_argument("--root", default="data/VisA_pytorch/1cls")
+    ap.add_argument("--out", default="/tmp/aiaa3201_student/agg")
     ap.add_argument("--shots", type=int, nargs="+", default=SHOTS)
     ap.add_argument("--seeds", type=int, nargs="+", default=SEEDS)
     args = ap.parse_args()

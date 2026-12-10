@@ -10,7 +10,7 @@
    "C_NG": "{\"decision\":\"NG\",\"anomaly_score\":1.0,\"confidence\":0.5,\"defect_type\":\"unknown\",\"evidence\":\"\",\"regions\":[]}"
   },
   "fc_score_def": "sum_logP(C_NG) - sum_logP(C_OK)",
-  "manifest": "/data/disk2/home/qzheng610/qwen_work/v2/manifest_v4_test.json",
+  "manifest": "${PROJECT_ROOT}/v2/manifest_v4_test.json",
   "n_records": 696,
   "device": "NVIDIA RTX A6000"
  },

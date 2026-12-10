@@ -27,7 +27,7 @@ _spec.loader.exec_module(p1)
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("category")
-    ap.add_argument("--root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--shot", type=int, default=1)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--n_good", type=int, default=2)
@@ -60,7 +60,7 @@ def main():
              else np.zeros((C.EVAL_SIZE,) * 2, np.uint8))
         rows.append(np.concatenate([img, np.stack([m * 255] * 3, -1), heat], axis=1))
     grid = np.concatenate(rows, axis=0)
-    out = args.out or f"/tmp/slv176/debug/{cat}_montage.png"
+    out = args.out or f"/tmp/aiaa3201/debug/{cat}_montage.png"
     os.makedirs(os.path.dirname(out), exist_ok=True)
     cv2.imwrite(out, cv2.cvtColor(grid, cv2.COLOR_RGB2BGR))
     print("wrote", out, "rows:", len(rows))

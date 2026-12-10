@@ -22,7 +22,7 @@ are not used anywhere.
 ## Verification
 
 After the fixes (`run_grid.py` from commit `faad4ff`), the full grid was re-run
-on a fresh float32 cache (`/data/disk1/home/slv176/featcache32`, server).
+on a fresh float32 cache in the experiment environment.
 
 - 72/72 category-cells (12 shot/seed combos × 6 categories) match the archived
   official per-seed metrics (`eval448_*shot_seed*.json`) with **max abs
@@ -43,7 +43,7 @@ on a fresh float32 cache (`/data/disk1/home/slv176/featcache32`, server).
 
 ```bash
 python run_grid.py --name base_L12_v2 --layers 12 --fusion single \
-  --cache /data/disk1/home/slv176/featcache32 --out /tmp/slv176/grid
+  --cache <FEATURE_CACHE> --out <OUTPUT_DIR>
 ```
 
 Cache directories from before the fix must not be reused: keys changed

@@ -15,8 +15,8 @@ Usage
 python scripts/make_heatmap_panel.py \
     --a scores/e1_dino448_nomask.json --a-name "DINOv2 ViT-S/14 @448" \
     --b scores/e1_clip448_L9_nomask.json --b-name "CLIP ViT-B/16 @448 (block 9)" \
-    --root /tmp/slv176/data/VisA_pytorch/1cls \
-    --out /tmp/slv176/grid/figs/heatmap_panel.png --per-cat 1
+    --root data/VisA_pytorch/1cls \
+    --out results/part3/figs/heatmap_panel.png --per-cat 1
 """
 
 import argparse
@@ -59,7 +59,7 @@ def main():
     ap.add_argument("--b", required=True)
     ap.add_argument("--a-name", default="DINOv2")
     ap.add_argument("--b-name", default="CLIP")
-    ap.add_argument("--root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--out", default="heatmap_panel.png")
     ap.add_argument("--per-cat", type=int, default=1)
     ap.add_argument("--cats", nargs="*", default=None)

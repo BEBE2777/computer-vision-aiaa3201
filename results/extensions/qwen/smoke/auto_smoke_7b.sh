@@ -1,7 +1,7 @@
 #!/bin/bash
 # Wait for 7B shards to finish, verify sizes, then run 7B GPU smoke with the
 # SAME frozen prompt/schema/eval scope as the 2B smoke (1-shot, seed 0, 2/class).
-BASE=/data/disk2/home/qzheng610/qwen_work
+BASE=${QWEN_WORK_DIR:-$HOME/qwen_work}
 DST=$BASE/qwen2vl7b_local
 LOG=$BASE/auto_smoke_7b.log
 exec > "$LOG" 2>&1
@@ -36,7 +36,7 @@ for s in "${!EXP[@]}"; do
   if [ "$sz" -lt "$(( ${EXP[$s]} - 5000000 ))" ]; then echo "SHARD_INCOMPLETE $s $sz"; exit 1; fi
 done
 
-V=/tmp/slv176/venv/bin/python
+V=python
 export PYTHONPATH=$BASE/pylibs
 $V -c "import json;json.load(open('$DST/tokenizer.json'));json.load(open('$DST/model.safetensors.index.json'));print('JSON_OK')" || exit 2
 

@@ -4,8 +4,8 @@
 # seeds 0/1/2 complete and reviewed, commit 6c1e86f).
 # Smoke (12 test imgs, --fresh) before each full run; abort queue on smoke fail.
 # Full runs are resume-capable (no --fresh): .partial merges by category/query_id.
-BASE=/data/disk2/home/qzheng610/qwen_work
-V=/tmp/slv176/venv/bin/python
+BASE=${QWEN_WORK_DIR:-$HOME/qwen_work}
+V=python
 export PYTHONPATH=$BASE/pylibs
 cd $BASE/v2 || exit 1
 mkdir -p logs_v5ext

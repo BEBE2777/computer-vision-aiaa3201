@@ -1,6 +1,6 @@
 import csv, json, os, subprocess, collections
 
-AGG = "/tmp/qzheng610_p2/agg"
+AGG = "/tmp/aiaa3201_student/agg"
 SHOTS = [1, 2, 4, 8]
 SEEDS = [0, 1, 2]
 
@@ -41,7 +41,7 @@ for k, v in json.load(open(os.path.join(AGG, "summary_448.json")))["cells"].item
 print("cells with !=960 test images:", missing if missing else "none")
 
 # inventory of produced artefacts
-base = "/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448"
+base = "/tmp/aiaa3201_student/results_VisA/dinov2_vits14_448"
 inv = collections.Counter()
 new_files = []
 for d in sorted(os.listdir(base)):
@@ -62,7 +62,7 @@ print("\nnon-map, non-png files (%d):" % len(new_files))
 for f in sorted(new_files):
     print("  ", f)
 
-subprocess.run(["tar", "czf", "/tmp/qzheng610_p2/p2_part2_calib20r2.tgz",
-                "-C", "/tmp/qzheng610_p2", "results_VisA", "agg", "logs", "scripts"],
+subprocess.run(["tar", "czf", "/tmp/aiaa3201_student/p2_part2_calib20r2.tgz",
+                "-C", "/tmp/aiaa3201_student", "results_VisA", "agg", "logs", "scripts"],
                check=True)
-print("\ntarball:", os.path.getsize("/tmp/qzheng610_p2/p2_part2_calib20r2.tgz") // 1024 // 1024, "MB")
+print("\ntarball:", os.path.getsize("/tmp/aiaa3201_student/p2_part2_calib20r2.tgz") // 1024 // 1024, "MB")

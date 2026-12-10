@@ -69,7 +69,7 @@ export DINOV2_HUB_DIR=/path/to/dinov2   # local clone of facebookresearch/dinov2
 | Model | Source | How it is loaded |
 |---|---|---|
 | DINOv2 ViT-S/14 | official `dinov2_vits14_pretrain.pth` from `dl.fbaipublicfiles.com` | `torch.hub` with `source='local'` against a clone of `facebookresearch/dinov2` (`DINOV2_HUB_DIR`) |
-| CLIP ViT-B/16 | OpenAI CLIP weights (`ViT-B-16.pt`) | downloaded once into `--clip_download_root` (default on the server: `/data/disk1/home/slv176/models/clip`); no HuggingFace path is used |
+| CLIP ViT-B/16 | OpenAI CLIP weights (`ViT-B-16.pt`) | downloaded once into `--clip_download_root` (default `models/clip` when run from `p2-anomaly/`); no HuggingFace path is used |
 
 Two environment notes from the course server (kept here because they change the commands):
 
@@ -171,9 +171,15 @@ Headline numbers (image AUROC, mean ± std over seeds 0/1/2, six VisA categories
 | AnomalyDINO official (Part 2, masked) | **94.61 ± 0.84** | **95.33** | **96.15** | **96.62** |
 | DINOv2 @448, no mask (control) | 93.34 ± 0.72 | 94.16 | 94.92 | 95.37 |
 | CLIP @448 block 9, no mask (E1) | 87.70 ± 1.24 | 89.22 | 89.27 | 89.48 |
-| **DINOv2+CLIP fusion, α=0.5** (shots 1/2/4) | 94.82 ± 0.59 | — | — | — |
 
-Pixel AUROC for Part 2: 98.08 / 98.22 / 98.36 / 98.47.
+Entries are macro image AUROC means over seeds; the displayed standard deviations are for
+the 1-shot row. Pixel AUROC for the official Part 2 model is 98.08 / 98.22 / 98.36 / 98.47.
+
+The pre-registered DINOv2+CLIP score fusion (α=0.5) averages **94.82 ± 0.59** over the nine
+1/2/4-shot × seed cells, versus 94.14 ± 0.88 for DINOv2 alone; it is positive in eight of
+nine cells. This is a nine-cell summary, not a 1-shot-only table entry. The separate Qwen2-VL
+branch reaches 95.75 macro image AUROC on its 696-image holdout at 1-shot/seed 0, but has no
+pixel maps and its cross-seed advantage over DINOv2 is uncertain.
 
 Detailed artefacts:
 
@@ -181,8 +187,10 @@ Detailed artefacts:
 * `results/part3/e1_full.md` — E1 comparison narrative (per-category deltas, error taxonomy);
 * `results/part3/fusion/dinov2_clip_9cells.md` — fusion alpha sweep across 9 cells;
 * `results/part3/bench_t6/bench_report.md` — measured latency/memory
-  (DINOv2 148.5 ms / 120 MiB, CLIP 123.4 ms / 655 MiB per image, batch=1, 6 threads);
-* `results/part3/error_cases.csv` — per-image verdicts of both arms (multimodal column pending);
+  (mean DINOv2 149.7 ms / 120 MiB, mean CLIP 127.9 ms / 655 MiB per image; batch=1, 6 threads;
+  medians are 148.5 ms and 123.4 ms);
+* `results/part3/error_cases.csv` — per-image verdicts of the two visual arms; Qwen's separate
+  696-image comparison is archived under `../results/extensions/qwen/`;
 * `results/part3/figs/` — `auroc_vs_shots.png`, `per_category_1shot.png`, `heatmap_panel.png`,
   `pipeline.png`;
 * `docs/part3/report/main.pdf` — the CVPR-style report (sources in `docs/part3/report/`).

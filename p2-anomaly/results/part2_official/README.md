@@ -1,54 +1,40 @@
-# Part 2 official AnomalyDINO — server backup (archived 2026-11-18)
+# Official AnomalyDINO reproduction artifacts
 
-Backup of the light-weight raw outputs of the **official** AnomalyDINO Part 2 runs,
-retrieved from the GPU server (`121.12.5.46:10084`, user `slv176`) before the
-`/tmp` copies could be lost. The aggregated per-seed metrics, refs and args derived
-from these runs live in the top-level frozen archive `results/part2/` (verified
-byte-identical against the server bundle on 2026-11-18); this directory holds the
-additional raw artifacts that were **not** previously committed.
+This directory archives the official-code Part 2 runs and their lightweight metrics. The
+per-shot/seed aggregate and the project-level summary are in [`../../../results/part2/`](../../../results/part2/).
+The corresponding cached-runner parity report is `parity_report.md`.
 
-## Contents
+## Main result
 
+On the six object-centric VisA categories, official AnomalyDINO (DINOv2 ViT-S/14, 448 px,
+agnostic preprocessing with its PCA foreground mask) reaches image AUROC 94.61 / 95.33 /
+96.15 / 96.62 for 1 / 2 / 4 / 8 shots. Pixel AUROC is 98.08 / 98.22 / 98.36 / 98.47.
+Each value is the mean over seeds 0, 1 and 2; per-cell results and standard deviations are
+archived in `agg/` and `../../../results/part2/`.
+
+## Contents and provenance
+
+- `agg/`: the 12 shot/seed cells and the aggregate table.
+- `raw_runs/`: lightweight arguments, references and metrics for the archived runs.
+- `scripts/`: historical orchestration and evaluation helpers.
+- No VisA images, ground-truth masks, model weights, feature caches or raw anomaly maps are
+  included. Machine-specific paths in archived run metadata are not required to interpret
+  the metrics; use `VISA_ROOT`, `DINOV2_HUB_DIR` and local output/cache directories when
+  reproducing on a different host.
+
+## Reproduction outline
+
+Install the dependencies in `../../code/anomalydino/requirements.txt`, prepare the VisA
+1-class layout as described in `../../README.md`, and run from `p2-anomaly/`:
+
+```bash
+python code/anomalydino/run_anomalydino.py \
+  --dataset VisA --model_name dinov2_vits14 \
+  --data_root "$VISA_ROOT" --preprocess agnostic --resolution 448 \
+  --shots 1 2 4 8 --num_seeds 3 --calib_exclude 20 \
+  --eval_clf --no-eval-segm --faiss_on_cpu --warmup_iters 3
 ```
-p2-anomaly/results/part2_official/
-├── eval448_{1,2,8}shot.json            # seed-0 cells re-scored with eval_maps.py
-│                                       # (1/2/8-shot; archived earlier, unchanged)
-├── metrics_{2,8}shot_seed0.json        # official metrics_seed=0.json (xcheck runs, slv176)
-├── agg/                                # aggregation outputs from the 2026-11-11 rerun
-│   ├── cell_<shot>shot_seed<k>.json    #   one summary json per cell (12 cells)
-│   ├── eval448_4shot_seed0.json        #   4-shot seed-0 post-hoc scoring
-│   ├── perseed_448.csv / table_448_wide.csv
-│   └── summary_448.csv / summary_448.json
-├── raw_runs/
-│   ├── slv176_seed0/                   # pre-existing seed-0 runs (tags calib20 / xcheck)
-│   │   └── <run_name>/{args.yaml, preprocess.yaml, measurements_seed=0.csv,
-│   │                    metrics_seed=0.json (xcheck only), refs/*.json}
-│   └── qzheng610_calib20r2/            # rerun 2026-11-11 under /tmp/qzheng610_p2
-│       └── <shot>-shot_preprocess=agnostic_calib20r2/{args.yaml, preprocess.yaml,
-│                        measurements_seed={0,1,2}.csv, metrics_seed={0,1,2}.json, refs/*.json}
-├── logs/                               # driver + per-seed run logs from the rerun
-└── scripts/                            # rerun orchestration scripts (run_missing*.sh,
-                                        # stage.py, finalize.py, eval_perseed.py, watch.sh)
-```
 
-## Provenance and verification
-
-- Source paths on the server:
-  - `/tmp/slv176/results_VisA/dinov2_vits14_448/` (pre-existing seed-0 cells)
-  - `/tmp/qzheng610_p2/results_VisA/dinov2_vits14_448/` (new cells, seeds 1/2 + 4-shot seed 0)
-  - `/tmp/qzheng610_p2/{agg,scripts,logs}` and `/tmp/qzheng610_p2/upload.tgz`
-- Consistency checks performed 2026-11-18:
-  - `refs/` in the server bundle are byte-identical to `results/part2/refs/` (diff clean
-    for 1/2/4/8-shot seed 0 and 4-shot seeds 1/2).
-  - `args/`, per-seed `eval448_*_seed*.json` identical to `results/part2/`;
-    `summary_all_shots_seeds.csv` differs only in line endings (CRLF vs LF).
-  - Sample files re-checked by md5 against the server after download (summary_448.json,
-    4-shot metrics_seed=0.json, candle_shot=4_seed=2.json) — all match.
-- The old empty `metrics_1shot_seed0.json` (0 bytes) was **removed**: no such file ever
-  existed on the server — the 1-shot seed-0 cell has `measurements_seed=0.csv` only, and
-  its Image/Pixel AUROC lives in `eval448_1shot_seed0.json` / `agg/cell_1shot_seed0.json`.
-
-Deliberately **not** committed: raw `anomaly_maps/` (npy/tiff), per-category example PNGs
-(`anomaly_maps_examples_*.png`, `reference_samples.png`, `examples/`), VisA images or GT
-masks, model weights, or the server venv. The large raw tarball `p2_part2_calib20r2.tgz`
-(~168 MB) also remains server-side only.
+`VISA_ROOT` must point to the prepared `VisA_pytorch/1cls` directory. Follow the shared-GPU
+provider's current storage and scheduling rules; the archived commands are historical and
+should not be copied with machine-specific paths.

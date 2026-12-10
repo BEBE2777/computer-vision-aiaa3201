@@ -1,11 +1,11 @@
 #!/bin/bash
 # Pilot: finish backbone/preprocessing/layer choice for the frozen E1 config.
-cd /data/disk1/home/slv176/aiaa3201_p2 || exit 1
-PY=/tmp/slv176/venv/bin/python
-export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=/tmp/slv176/third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
-CACHE=/data/disk1/home/slv176/featcache32
-OUT=/tmp/slv176/grid
-LOG=/tmp/slv176/grid/pilot2.log
+cd . || exit 1
+PY=python
+export OMP_NUM_THREADS=1 DINOV2_HUB_DIR=third_party/dinov2 MPLBACKEND=Agg PYTHONUNBUFFERED=1
+CACHE=cache/featcache32
+OUT=results/part3
+LOG=results/part3/pilot2.log
 : > "$LOG"
 
 one () {
@@ -21,4 +21,4 @@ one pilot_clip448_squash_L12  --backbone clip --resolution 448 --no_mask --layer
 one pilot_clip448_shorde_L9   --backbone clip --resolution 448 --no_mask --layers 9  --clip_resize_mode short_edge
 
 echo "ALL_PILOT2_DONE" >> "$LOG"
-touch /tmp/slv176/grid/PILOT2_DONE
+touch results/part3/PILOT2_DONE

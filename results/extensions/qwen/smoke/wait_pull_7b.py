@@ -6,16 +6,22 @@ import os, time, json, sys
 from collections import Counter
 import paramiko
 
-HOST, PORT, USER = "121.12.5.46", 10084, "qzheng610"
+HOST = os.environ.get("COURSE_SERVER_HOST")
+PORT = int(os.environ.get("COURSE_SERVER_PORT", "10084"))
+USER = os.environ.get("COURSE_SERVER_USER")
+if not HOST or not USER:
+    raise SystemExit("Set COURSE_SERVER_HOST and COURSE_SERVER_USER")
 PASS = os.environ["GPU_PASS"]
-REMOTE = "/data/disk2/home/qzheng610/qwen_work/smoke_out/gpu_smoke_7b_shots_1.json"
-LOCAL = r"C:/Users/qzheng/Desktop/computer_vision/final_projects/aiaa3201_repo/results/extensions/qwen/smoke/gpu_smoke_7b_report.json"
-AUTOLOG = "/data/disk2/home/qzheng610/qwen_work/auto_smoke_7b.log"
+QWEN_WORK = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+REMOTE = os.environ.get("QWEN_REPORT_PATH", f"{QWEN_WORK}/smoke_out/gpu_smoke_7b_shots_1.json")
+LOCAL = os.path.join(os.path.dirname(__file__), "gpu_smoke_7b_report.json")
+AUTOLOG = os.environ.get("QWEN_AUTOLOG", f"{QWEN_WORK}/auto_smoke_7b.log")
 
 
 def connect():
     c = paramiko.SSHClient()
-    c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+    c.load_system_host_keys()
+    c.set_missing_host_key_policy(paramiko.RejectPolicy())
     c.connect(HOST, port=PORT, username=USER, password=PASS, timeout=20,
               allow_agent=False, look_for_keys=False)
     return c
@@ -40,7 +46,7 @@ def main():
                 print(f"PULLED {len(data)} bytes -> {LOCAL}", flush=True)
                 c.close()
                 break
-            i, o, e = c.exec_command(f"tail -6 {AUTOLOG} 2>/dev/null; echo '---SHARDS---'; du -sm /data/disk2/home/qzheng610/qwen_work/qwen2vl7b_local 2>/dev/null | cut -f1")
+            i, o, e = c.exec_command(f"tail -6 {AUTOLOG} 2>/dev/null; echo '---SHARDS---'; du -sm {QWEN_WORK}/qwen2vl7b_local 2>/dev/null | cut -f1")
             last_log = o.read().decode(errors="replace")
             print(f"[{time.strftime('%H:%M:%S')}] not ready\n{last_log}", flush=True)
             c.close()

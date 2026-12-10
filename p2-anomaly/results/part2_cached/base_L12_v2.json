@@ -391,9 +391,9 @@
   },
   "meta": {
     "name": "base_L12_v2",
-    "data_root": "/tmp/slv176/data/VisA_pytorch/1cls",
-    "cache": "/data/disk1/home/slv176/featcache32",
-    "out": "/tmp/slv176/grid",
+    "data_root": "VisA_pytorch/1cls",
+    "cache": "${PROJECT_ROOT}/featcache32",
+    "out": "${SCRATCH_ROOT}/grid",
     "model": "dinov2_vits14",
     "resolution": 448,
     "layers": [

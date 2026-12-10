@@ -7,9 +7,10 @@ per category in fixed order, 10 good + 10 bad from the remaining pool.
 import os, json, random
 from collections import Counter
 
-DATA = "/data/disk2/home/qzheng610/qwen_work/data/VisA_pytorch/1cls"
-REFS = "/data/disk2/home/qzheng610/qwen_work/refs_archive/1shot_seed0"
-V2 = "/data/disk2/home/qzheng610/qwen_work/v2"
+BASE = os.environ.get("QWEN_WORK_DIR", "qwen_work")
+DATA = os.environ.get("VISA_ROOT", f"{BASE}/data/VisA_pytorch/1cls")
+REFS = os.environ.get("QWEN_SEED0_REFS_DIR", f"{BASE}/refs_archive/1shot_seed0")
+V2 = f"{BASE}/v2"
 OUT = V2 + "/manifest_v3.json"
 
 CATS = ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"]

@@ -77,7 +77,7 @@ def score(idx, feats, mask, dtype="float32"):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data_root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--data_root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--model", default="dinov2_vits14")
     ap.add_argument("--resolution", type=int, default=448)
     ap.add_argument("--category", default="candle")

@@ -37,11 +37,11 @@ Reproducibility notes
 
 Usage on the shared A6000
 -------------------------
-    PY=/tmp/slv176/venv/bin/python
-    $PY scripts/bench_inference.py --backbone dinov2 --layers 12 --out /tmp/slv176/bench
+    PY=python
+    $PY scripts/bench_inference.py --backbone dinov2 --layers 12 --out results/part3/bench
     $PY scripts/bench_inference.py --backbone clip   --layers 9 --clip_resize_mode short_edge \
-        --out /tmp/slv176/bench
-    $PY scripts/bench_inference.py --report /tmp/slv176/bench
+        --out results/part3/bench
+    $PY scripts/bench_inference.py --report results/part3/bench
 
 The last call merges every bench_*.json in that directory into bench_report.md,
 which holds the table to paste into the paper. It needs no GPU and no torch.
@@ -395,10 +395,10 @@ def parse_args():
     p.add_argument("--resolution", type=int, default=448)
     p.add_argument("--layers", nargs="+", type=int, default=[12])
     p.add_argument("--pos_embedding_mode", default="interp", choices=["native", "interp"])
-    p.add_argument("--clip_download_root", default="/data/disk1/home/slv176/models/clip")
+    p.add_argument("--clip_download_root", default="models/clip")
     p.add_argument("--clip_resize_mode", default="short_edge",
                    choices=["short_edge_crop", "squash", "short_edge"])
-    p.add_argument("--data_root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    p.add_argument("--data_root", default="data/VisA_pytorch/1cls")
     p.add_argument("--categories", nargs="*", default=None)
     p.add_argument("--n_per_cat", type=int, default=30)
     p.add_argument("--ref_views", type=int, default=8,
@@ -413,7 +413,7 @@ def parse_args():
                    help="estimate the PCA foreground mask per query image (Part 2's "
                         "deployed path); off by default, which is the E1 --no_mask arm")
     p.add_argument("--device", default="cuda")
-    p.add_argument("--out", default="/tmp/slv176/bench")
+    p.add_argument("--out", default="results/part3/bench")
     p.add_argument("--report", default=None,
                    help="merge every bench_*.json in this directory into bench_report.md")
     args = p.parse_args()

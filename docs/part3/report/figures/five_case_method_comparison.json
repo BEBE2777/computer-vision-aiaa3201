@@ -1,0 +1,97 @@
+[
+  {
+    "path": "candle/test/good/0011.JPG",
+    "ground_truth": 0,
+    "template": {
+      "score": 0.7888706922531128,
+      "threshold": 0.7994963020086289,
+      "decision": "OK"
+    },
+    "dinov2": {
+      "score": 0.1890947249802676,
+      "threshold": 0.26869914680719376,
+      "decision": "OK"
+    },
+    "clip": {
+      "score": 0.3261376582086086,
+      "threshold": 0.35497959051281214,
+      "decision": "OK"
+    }
+  },
+  {
+    "path": "candle/test/bad/001.JPG",
+    "ground_truth": 1,
+    "template": {
+      "score": 0.8089885711669922,
+      "threshold": 0.7994963020086289,
+      "decision": "NG"
+    },
+    "dinov2": {
+      "score": 0.39007105881517584,
+      "threshold": 0.26869914680719376,
+      "decision": "NG"
+    },
+    "clip": {
+      "score": 0.41389162465929985,
+      "threshold": 0.35497959051281214,
+      "decision": "NG"
+    }
+  },
+  {
+    "path": "candle/test/bad/015.JPG",
+    "ground_truth": 1,
+    "template": {
+      "score": 0.7741336822509766,
+      "threshold": 0.7994963020086289,
+      "decision": "OK"
+    },
+    "dinov2": {
+      "score": 0.2781327881596305,
+      "threshold": 0.26869914680719376,
+      "decision": "NG"
+    },
+    "clip": {
+      "score": 0.34748348593711853,
+      "threshold": 0.35497959051281214,
+      "decision": "OK"
+    }
+  },
+  {
+    "path": "candle/test/bad/000.JPG",
+    "ground_truth": 1,
+    "template": {
+      "score": 0.7949135899543762,
+      "threshold": 0.7994963020086289,
+      "decision": "OK"
+    },
+    "dinov2": {
+      "score": 0.2109007699923082,
+      "threshold": 0.26869914680719376,
+      "decision": "OK"
+    },
+    "clip": {
+      "score": 0.37507831677794456,
+      "threshold": 0.35497959051281214,
+      "decision": "NG"
+    }
+  },
+  {
+    "path": "candle/test/good/0306.JPG",
+    "ground_truth": 0,
+    "template": {
+      "score": 0.7279223203659058,
+      "threshold": 0.7994963020086289,
+      "decision": "OK"
+    },
+    "dinov2": {
+      "score": 0.30813395977020264,
+      "threshold": 0.26869914680719376,
+      "decision": "NG"
+    },
+    "clip": {
+      "score": 0.3628388084471226,
+      "threshold": 0.35497959051281214,
+      "decision": "NG"
+    }
+  }
+]

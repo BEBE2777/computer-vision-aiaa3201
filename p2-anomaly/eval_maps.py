@@ -77,7 +77,7 @@ def summarise(shot, per_seed, cats=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
-    ap.add_argument("--data_root", default="/tmp/slv176/data/VisA_pytorch/1cls")
+    ap.add_argument("--data_root", default="data/VisA_pytorch/1cls")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 

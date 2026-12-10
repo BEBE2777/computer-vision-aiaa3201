@@ -10,10 +10,13 @@ forced_choice_score = logP(C_NG) - logP(C_OK)   (higher = more anomalous)
 No labels or ground truth are involved. Runs on CPU with two synthetic images.
 This script only checks CODE feasibility; it is NOT an evaluation result.
 """
-import torch, json, sys
+import torch, json, sys, os
 from PIL import Image, ImageDraw
 
-MODEL_DIR = "C:/Users/qzheng/.cache/huggingface/hub/qwen2vl2b_local"
+MODEL_DIR = os.environ.get(
+    "QWEN_MODEL_DIR",
+    os.path.expanduser("~/.cache/huggingface/hub/qwen2vl2b_local"),
+)
 
 # Candidate completions (mirror the model's natural JSON output format; neutral
 # confidence 0.5 for both; only decision + anomaly_score differ).

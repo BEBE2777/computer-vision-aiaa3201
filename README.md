@@ -41,6 +41,12 @@ predictions and reproducibility notes are in
 pixel-level heatmap. Report source and reproducibility appendix are in
 [`docs/part3/report/`](docs/part3/report/).
 
+For a same-image qualitative comparison of the template baseline, AnomalyDINO and CLIP, see
+`Five_case_method_comparison.png` in the submission archive. The figure uses archived,
+score-verified DINOv2/CLIP maps. To regenerate it, first rebuild those maps from cached
+features with `scripts/rebuild_case_maps_from_cache.py`, then run
+`scripts/make_five_method_panel.py`; neither step changes the source cache.
+
 | Part | Method | Entry point |
 |---|---|---|
 | 1 | Template difference: `0.5·abs(dI) + 0.5·(1−SSIM)` against the closest reference, Gaussian-smoothed, top-1 % mean pooling; ECC alignment available as an ablation (`--align ecc`) | `run_part1_template.py` |

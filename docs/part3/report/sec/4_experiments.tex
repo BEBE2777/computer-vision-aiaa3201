@@ -264,27 +264,26 @@ Per-image inference cost is measured separately at batch size 1 (Table~\ref{tab:
 end-to-end latency of one test image -- decode, resize/normalise, upload, backbone forward,
 1-NN over the reference bank, top-1\% pooling, pixel-map resize -- with feature extraction
 \emph{included} and bank construction amortised, plus peak CUDA memory on the same device.
-Each number is the median over 540 timed inferences on the shared RTX A6000 with 6 CPU
+Each number is the mean over 540 timed inferences on the shared RTX A6000 with 6 CPU
 threads; pinned to the single thread the grid runs use for bit-exact reproducibility, the
 same pipeline costs 338--380\,ms per image.
 
 \begin{table}[t]
 \centering
-\caption{Measured per-image inference cost (batch size 1, RTX A6000, 6 CPU threads, median
+\caption{Measured per-image inference cost (batch size 1, RTX A6000, 6 CPU threads, mean
 of 540 inferences; feature extraction included, bank construction amortised; peak memory
-from the CUDA allocator). The 1-NN search dominates (${\sim}74$\,ms); the encoder forward
-is 15\,ms (DINOv2) / 17\,ms (CLIP). Part~2's official configuration additionally estimates
-a PCA foreground mask per query ($+13$\,ms) and scores roughly half as many query patches;
-the encoder cost is unchanged.}
+from the CUDA allocator). The mask stage takes approximately 14\,ms on average; total
+latency also includes other stages and varies on the shared machine.}
 \label{tab:cost}
 \footnotesize
-\setlength{\tabcolsep}{3.0pt}
+\setlength{\tabcolsep}{1.8pt}
 \begin{tabular}{lrrr}
 \toprule
 Encoder & Lat.\ (ms) & Mem (MiB) & Par.\ (M) \\
 \midrule
-DINOv2 ViT-S/14 @448 & 148.5 & 120 & 22.1 \\
-CLIP ViT-B/16 @448, L9 & 123.4 & 655 & 86.2 \\
+DINOv2 @448, no mask & 149.7 & 120 & 22.1 \\
+DINOv2 @448, masked query & 212.2 & 120 & 22.1 \\
+CLIP @448 L9, no mask & 127.9 & 655 & 86.2 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -302,7 +301,7 @@ position-table interpolation addresses this and is probe-verified but cannot be 
 visual-pair fusion covers shots 1/2/4 (shot 8 is not fused); the Qwen branch is evaluated on
 a 696-image subset whose reference seeds are reused across evaluations -- a stability result,
 not an independent blind test. Latency and memory were measured on a shared GPU with another
-tenant active; medians are reported, and single-thread figures are given for the worst case.
+tenant active; means are reported, and single-thread figures are given for context.
 Finally, all six categories are object-centric product photographs; none of these
 conclusions should be quoted for texture categories or scene-level anomalies, and MVTec
 AD~2's harder scenarios~\cite{hecklerkram2026mvtec2} indicate the easier part of the problem

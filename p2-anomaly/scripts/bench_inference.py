@@ -373,7 +373,8 @@ def report(out_dir):
               f"- {r0['config']['passes']} timed passes over "
               f"{r0['stages_ms']['end_to_end']['n'] // max(r0['config']['passes'], 1)} images, "
               f"{r0['config']['warmup']} warm-up iterations discarded",
-              "- faiss/MKL threads pinned to 1, torch.set_num_threads(1), batch size 1",
+              "- CPU thread settings are recorded per run in each JSON's `env` and `config` "
+              "fields; non-default thread counts are also shown in the row labels. Batch size 1.",
               f"- CUDA allocator: weights {m0.get('weights_resident', float('nan')):.0f} MiB, "
               f"peak allocated {m0.get('peak_allocated', float('nan')):.0f} MiB, "
               f"peak reserved {m0.get('peak_reserved', float('nan')):.0f} MiB",

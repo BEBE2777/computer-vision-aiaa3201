@@ -43,7 +43,7 @@ pixel-level heatmap. Report source and reproducibility appendix are in
 
 | Part | Method | Entry point |
 |---|---|---|
-| 1 | Template difference: `0.5·|dI| + 0.5·(1−SSIM)` against the closest reference, Gaussian-smoothed, top-1 % mean pooling; ECC alignment available as an ablation (`--align ecc`) | `run_part1_template.py` |
+| 1 | Template difference: `0.5·abs(dI) + 0.5·(1−SSIM)` against the closest reference, Gaussian-smoothed, top-1 % mean pooling; ECC alignment available as an ablation (`--align ecc`) | `run_part1_template.py` |
 | 2 | Reproduce AnomalyDINO: DINOv2 ViT-S/14, 448 px, agnostic preprocessing, 6 VisA categories, shots {1,2,4,8}, seeds {0,1,2} | `scripts/run_part2.sh` |
 | 3 | Controlled DINOv2/CLIP comparison and calibrated image-score fusion; Qwen2-VL is a separate image-level branch | `scripts/run_e1_full.sh`, `scripts/fuse_sweep.py`, `results/extensions/qwen/` |
 
@@ -132,6 +132,17 @@ the historical shell scripts contain machine-specific paths and must be adapted.
 Its 696-image subset and image-only output must not be confused with the 960-image visual
 grid or pixel heatmaps. The original experiments used an RTX A6000; they have not been
 rerun as part of this README check.
+
+To reproduce the supplementary five-case candle comparison, obtain the VisA 1cls images,
+masks and archived 1-shot reference, then run from `p2-anomaly/`:
+
+```bash
+python scripts/make_case_decisions.py --data-root <VisA_pytorch>/1cls --out <output_dir>/five_case_comparison.png
+```
+
+This recomputes the template baseline on CPU; DINOv2 and CLIP are archived image-level
+scores, not generated heatmaps. The samples are chosen by visual-arm outcome and the
+panel is qualitative, not a representative estimate of detection performance.
 
 ## Notes
 
